@@ -1,0 +1,1001 @@
+restaurant_id,day_of_week,is_weekend,orders,meals_prepared,previous_surplus,restaurant_type,event_day,temperature,surplus_meals
+R041,Monday,0,86,138,22,Restaurant,0,22,69
+R044,Saturday,1,254,296,32,Restaurant,0,20,112
+R033,Friday,0,120,174,17,Fast Food,1,36,91
+R049,Sunday,1,194,226,26,Cafe,0,24,57
+R022,Monday,0,103,132,11,Cafe,0,37,56
+R003,Saturday,1,261,273,29,Restaurant,0,38,63
+R024,Friday,0,129,179,9,Restaurant,0,27,65
+R015,Sunday,1,159,181,34,Fast Food,0,23,63
+R014,Saturday,1,222,270,46,Restaurant,0,35,89
+R011,Thursday,0,177,199,45,Fast Food,0,39,70
+R050,Sunday,1,175,219,7,Cafe,1,24,81
+R014,Saturday,1,262,308,34,Restaurant,0,22,117
+R036,Friday,0,190,233,42,Cafe,1,22,94
+R049,Monday,0,166,146,45,Restaurant,1,30,43
+R034,Wednesday,0,82,130,51,Restaurant,0,38,75
+R019,Thursday,0,120,154,5,Fast Food,0,34,52
+R033,Monday,0,156,214,45,Fast Food,0,22,100
+R011,Friday,0,236,247,43,Cafe,1,29,61
+R016,Monday,0,165,250,10,Restaurant,1,35,120
+R043,Thursday,0,253,289,21,Fast Food,1,40,119
+R026,Saturday,1,233,271,33,Restaurant,0,25,109
+R002,Friday,0,138,180,19,Restaurant,0,40,68
+R015,Monday,0,88,148,26,Restaurant,0,26,78
+R014,Friday,0,148,234,41,Fast Food,1,33,124
+R007,Monday,0,213,280,32,Cafe,1,38,101
+R004,Thursday,0,166,222,60,Restaurant,0,24,109
+R029,Tuesday,0,188,204,22,Cafe,0,20,59
+R036,Monday,0,92,138,39,Restaurant,0,25,76
+R032,Thursday,0,134,194,30,Restaurant,0,30,105
+R025,Wednesday,0,225,251,32,Fast Food,1,27,94
+R038,Saturday,1,251,303,25,Restaurant,0,36,107
+R034,Tuesday,0,94,131,10,Restaurant,0,37,65
+R016,Thursday,0,110,151,20,Fast Food,0,37,76
+R043,Friday,0,213,238,21,Restaurant,0,25,81
+R009,Saturday,1,215,240,53,Restaurant,0,32,70
+R037,Monday,0,98,137,18,Fast Food,0,22,53
+R005,Tuesday,0,174,197,15,Cafe,0,37,43
+R042,Friday,0,82,129,57,Fast Food,0,39,78
+R009,Wednesday,0,109,120,52,Fast Food,0,26,45
+R014,Saturday,1,246,281,45,Cafe,1,20,97
+R003,Monday,0,165,219,13,Fast Food,0,23,81
+R036,Saturday,1,254,259,12,Restaurant,0,35,81
+R024,Friday,0,117,149,13,Restaurant,0,29,48
+R003,Wednesday,0,133,181,20,Fast Food,0,29,71
+R027,Friday,0,119,139,60,Restaurant,0,31,65
+R048,Wednesday,0,185,241,47,Fast Food,0,26,113
+R045,Monday,0,177,237,7,Cafe,0,24,86
+R030,Wednesday,0,158,215,55,Restaurant,0,18,92
+R026,Wednesday,0,151,211,9,Cafe,0,38,91
+R044,Sunday,1,268,274,12,Cafe,0,36,36
+R017,Monday,0,107,150,32,Cafe,0,31,67
+R033,Monday,0,178,219,17,Cafe,0,40,81
+R034,Sunday,1,290,341,52,Fast Food,0,29,120
+R043,Wednesday,0,160,207,59,Restaurant,0,34,94
+R027,Wednesday,0,183,232,23,Fast Food,0,24,92
+R025,Saturday,1,193,234,24,Cafe,0,27,91
+R028,Sunday,1,221,254,33,Fast Food,0,34,83
+R048,Tuesday,0,101,124,37,Fast Food,0,20,42
+R049,Tuesday,0,159,178,56,Restaurant,0,18,74
+R031,Friday,0,98,132,31,Fast Food,0,40,54
+R032,Thursday,0,142,156,46,Fast Food,0,21,41
+R015,Tuesday,0,212,246,8,Fast Food,0,21,80
+R030,Saturday,1,335,371,25,Cafe,1,23,110
+R029,Wednesday,0,203,236,45,Cafe,1,26,97
+R016,Wednesday,0,165,190,39,Restaurant,0,22,72
+R045,Tuesday,0,134,143,31,Cafe,0,35,41
+R004,Tuesday,0,187,216,54,Fast Food,0,36,79
+R001,Wednesday,0,156,209,29,Cafe,0,33,97
+R028,Thursday,0,117,165,26,Fast Food,1,22,69
+R026,Friday,0,86,96,46,Cafe,0,32,39
+R017,Thursday,0,163,181,34,Cafe,0,30,63
+R027,Wednesday,0,100,135,6,Fast Food,0,29,61
+R005,Sunday,1,168,174,20,Restaurant,0,37,55
+R009,Thursday,0,109,150,18,Cafe,0,29,73
+R039,Saturday,1,188,245,15,Cafe,0,36,115
+R020,Friday,0,176,206,50,Restaurant,0,36,66
+R041,Tuesday,0,106,155,54,Cafe,0,36,73
+R023,Friday,0,189,236,28,Restaurant,0,18,76
+R032,Monday,0,190,218,45,Cafe,0,31,85
+R034,Saturday,1,265,340,39,Cafe,1,36,158
+R006,Wednesday,0,236,236,53,Cafe,1,33,48
+R032,Tuesday,0,170,226,21,Cafe,0,37,87
+R018,Friday,0,82,120,17,Restaurant,0,31,57
+R049,Tuesday,0,222,272,50,Cafe,1,27,126
+R020,Saturday,1,289,315,38,Cafe,1,29,91
+R020,Wednesday,0,139,151,51,Restaurant,0,21,41
+R049,Saturday,1,169,187,52,Cafe,0,36,43
+R034,Friday,0,152,163,58,Restaurant,0,25,54
+R020,Monday,0,216,229,22,Restaurant,0,35,69
+R009,Saturday,1,241,301,5,Fast Food,0,33,110
+R022,Tuesday,0,93,114,60,Cafe,0,20,51
+R005,Friday,0,93,107,14,Fast Food,0,20,26
+R008,Friday,0,186,229,43,Fast Food,0,34,91
+R029,Wednesday,0,189,213,41,Fast Food,0,37,51
+R007,Sunday,1,203,221,21,Fast Food,0,23,73
+R036,Monday,0,158,147,31,Cafe,1,25,46
+R045,Sunday,1,230,278,19,Cafe,0,31,114
+R015,Saturday,1,165,222,14,Restaurant,0,23,83
+R039,Saturday,1,211,223,34,Fast Food,0,40,64
+R018,Friday,0,218,254,33,Restaurant,0,31,74
+R039,Wednesday,0,86,96,19,Fast Food,0,39,24
+R037,Monday,0,161,190,38,Fast Food,1,36,89
+R006,Thursday,0,169,200,26,Cafe,0,23,74
+R045,Thursday,0,153,200,30,Fast Food,0,32,95
+R017,Wednesday,0,109,163,30,Fast Food,0,39,72
+R030,Thursday,0,153,158,38,Cafe,1,19,59
+R019,Thursday,0,204,216,6,Fast Food,0,40,67
+R036,Monday,0,211,255,19,Restaurant,1,22,103
+R033,Saturday,1,205,263,35,Cafe,0,32,102
+R025,Tuesday,0,210,262,13,Restaurant,0,31,102
+R033,Wednesday,0,109,151,51,Cafe,1,35,87
+R036,Sunday,1,273,307,25,Restaurant,0,36,98
+R050,Thursday,0,135,178,52,Cafe,1,38,85
+R003,Tuesday,0,234,303,26,Restaurant,1,32,151
+R027,Sunday,1,153,188,55,Cafe,0,37,68
+R042,Monday,0,204,283,48,Fast Food,1,40,131
+R035,Monday,0,97,117,45,Fast Food,0,25,41
+R028,Monday,0,105,138,15,Fast Food,0,18,66
+R004,Wednesday,0,171,199,32,Restaurant,0,34,70
+R044,Sunday,1,225,245,10,Fast Food,1,25,76
+R015,Thursday,0,145,179,21,Fast Food,0,32,55
+R044,Friday,0,120,129,33,Cafe,0,38,26
+R045,Wednesday,0,246,281,24,Restaurant,1,25,110
+R037,Wednesday,0,192,181,58,Fast Food,1,36,28
+R039,Saturday,1,255,309,56,Restaurant,0,25,107
+R040,Wednesday,0,115,160,11,Fast Food,0,27,63
+R003,Friday,0,173,224,13,Restaurant,0,28,79
+R012,Tuesday,0,113,168,39,Cafe,0,23,89
+R031,Sunday,1,256,321,26,Restaurant,1,25,118
+R036,Wednesday,0,103,158,30,Restaurant,0,35,88
+R024,Saturday,1,214,243,57,Fast Food,0,21,73
+R031,Monday,0,163,207,19,Fast Food,0,38,69
+R045,Wednesday,0,184,196,13,Restaurant,0,27,32
+R008,Monday,0,183,241,13,Cafe,1,40,98
+R038,Saturday,1,212,243,11,Cafe,1,40,99
+R029,Tuesday,0,172,183,48,Cafe,0,19,56
+R013,Monday,0,196,206,47,Restaurant,0,19,45
+R016,Tuesday,0,132,141,58,Fast Food,0,36,51
+R015,Wednesday,0,117,172,43,Restaurant,0,22,73
+R035,Wednesday,0,124,136,47,Restaurant,0,18,48
+R016,Friday,0,162,168,16,Cafe,0,22,33
+R034,Monday,0,96,131,33,Cafe,0,32,59
+R040,Monday,0,213,237,34,Fast Food,0,19,51
+R026,Thursday,0,107,143,50,Cafe,0,20,69
+R010,Monday,0,112,134,44,Fast Food,0,30,40
+R034,Wednesday,0,196,233,43,Cafe,0,40,98
+R042,Saturday,1,192,225,19,Cafe,0,32,78
+R047,Monday,0,160,192,25,Fast Food,0,29,53
+R044,Thursday,0,97,107,58,Restaurant,0,31,46
+R048,Wednesday,0,113,153,8,Fast Food,0,39,73
+R023,Sunday,1,264,272,23,Fast Food,0,29,85
+R033,Tuesday,0,119,166,35,Restaurant,0,29,68
+R024,Monday,0,151,192,19,Cafe,0,37,61
+R045,Wednesday,0,87,103,22,Fast Food,0,28,39
+R012,Sunday,1,182,229,30,Restaurant,0,38,71
+R006,Saturday,1,258,287,31,Cafe,0,23,92
+R047,Wednesday,0,101,109,14,Restaurant,0,39,39
+R029,Saturday,1,249,292,33,Cafe,0,24,85
+R008,Wednesday,0,243,264,23,Fast Food,1,27,112
+R039,Monday,0,81,99,24,Restaurant,0,26,41
+R008,Monday,0,207,259,32,Restaurant,0,30,97
+R015,Friday,0,170,179,30,Fast Food,0,31,64
+R005,Sunday,1,264,285,41,Cafe,1,30,121
+R011,Sunday,1,271,299,10,Cafe,0,25,87
+R026,Friday,0,100,130,60,Cafe,0,25,63
+R011,Monday,0,210,255,12,Fast Food,0,29,95
+R042,Sunday,1,162,173,14,Cafe,0,23,43
+R049,Sunday,1,196,262,45,Cafe,1,36,129
+R041,Wednesday,0,178,190,9,Cafe,1,26,62
+R033,Monday,0,159,193,33,Restaurant,0,29,60
+R005,Saturday,1,229,270,37,Cafe,1,19,106
+R021,Friday,0,227,279,14,Restaurant,1,40,129
+R003,Tuesday,0,192,225,38,Fast Food,0,29,82
+R019,Thursday,0,184,238,26,Fast Food,0,38,89
+R005,Wednesday,0,104,144,48,Cafe,0,26,64
+R043,Friday,0,118,144,10,Fast Food,0,29,56
+R042,Saturday,1,218,261,50,Restaurant,0,35,99
+R022,Sunday,1,184,233,58,Fast Food,0,38,88
+R033,Wednesday,0,84,112,24,Restaurant,0,28,41
+R032,Tuesday,0,137,150,14,Restaurant,0,21,43
+R035,Sunday,1,246,293,26,Fast Food,0,37,106
+R011,Tuesday,0,165,236,33,Restaurant,1,25,107
+R049,Saturday,1,270,320,20,Cafe,1,39,102
+R030,Sunday,1,261,292,37,Fast Food,1,37,121
+R004,Saturday,1,256,296,11,Fast Food,0,27,114
+R011,Wednesday,0,195,232,14,Cafe,0,25,66
+R023,Monday,0,186,194,30,Fast Food,0,25,54
+R006,Wednesday,0,137,143,25,Restaurant,0,22,47
+R019,Sunday,1,322,391,13,Fast Food,1,18,114
+R017,Tuesday,0,145,227,51,Fast Food,1,27,134
+R004,Tuesday,0,211,259,55,Fast Food,1,33,100
+R041,Friday,0,161,250,14,Cafe,1,29,150
+R012,Saturday,1,164,192,9,Fast Food,0,30,50
+R003,Saturday,1,232,253,52,Restaurant,0,20,82
+R047,Saturday,1,185,227,52,Cafe,0,19,92
+R022,Sunday,1,263,282,34,Fast Food,1,22,119
+R003,Wednesday,0,131,138,55,Restaurant,0,28,30
+R033,Thursday,0,219,254,21,Restaurant,0,27,89
+R050,Monday,0,209,253,12,Cafe,1,32,88
+R022,Tuesday,0,207,256,36,Cafe,0,20,86
+R006,Thursday,0,126,165,23,Cafe,0,20,72
+R019,Wednesday,0,194,237,50,Cafe,0,40,91
+R029,Monday,0,170,214,32,Cafe,0,20,77
+R026,Wednesday,0,211,267,52,Fast Food,0,18,121
+R039,Saturday,1,224,237,9,Restaurant,0,29,65
+R037,Monday,0,119,167,33,Cafe,0,32,70
+R037,Tuesday,0,215,243,30,Cafe,0,25,56
+R002,Saturday,1,188,226,29,Fast Food,0,26,70
+R046,Thursday,0,166,205,23,Fast Food,1,22,83
+R012,Saturday,1,228,284,48,Cafe,0,40,129
+R035,Wednesday,0,156,215,15,Fast Food,0,29,92
+R008,Tuesday,0,115,135,55,Cafe,0,29,50
+R024,Thursday,0,113,157,10,Restaurant,0,30,57
+R047,Thursday,0,214,245,54,Cafe,0,22,62
+R042,Monday,0,195,229,48,Fast Food,0,22,66
+R050,Friday,0,126,180,13,Cafe,0,21,80
+R020,Tuesday,0,121,146,50,Restaurant,0,34,47
+R006,Wednesday,0,130,175,40,Cafe,0,38,83
+R035,Monday,0,208,254,15,Fast Food,0,23,83
+R047,Friday,0,166,224,41,Restaurant,0,20,113
+R042,Sunday,1,277,296,54,Fast Food,1,18,97
+R042,Wednesday,0,242,272,56,Fast Food,1,20,88
+R029,Thursday,0,203,237,18,Cafe,0,28,62
+R021,Saturday,1,223,236,53,Cafe,0,28,77
+R008,Wednesday,0,195,215,14,Restaurant,0,27,44
+R040,Thursday,0,143,203,15,Cafe,0,24,84
+R032,Friday,0,199,235,24,Cafe,0,20,62
+R033,Thursday,0,141,159,42,Cafe,0,19,59
+R039,Sunday,1,276,323,5,Restaurant,1,29,104
+R003,Thursday,0,93,134,40,Restaurant,0,35,70
+R025,Friday,0,195,248,40,Cafe,0,22,80
+R026,Wednesday,0,166,206,28,Restaurant,0,37,77
+R033,Monday,0,91,98,13,Fast Food,0,33,26
+R010,Friday,0,211,224,25,Fast Food,0,23,63
+R040,Saturday,1,279,288,37,Fast Food,1,33,69
+R022,Saturday,1,164,206,24,Fast Food,0,37,79
+R042,Sunday,1,214,222,42,Cafe,0,34,52
+R040,Sunday,1,216,273,48,Restaurant,0,36,88
+R008,Tuesday,0,84,117,25,Cafe,0,31,50
+R027,Friday,0,200,260,59,Fast Food,0,40,123
+R014,Friday,0,203,241,35,Fast Food,1,32,82
+R035,Wednesday,0,147,191,35,Restaurant,0,26,77
+R015,Wednesday,0,193,253,18,Fast Food,1,29,112
+R019,Monday,0,219,248,30,Cafe,0,27,97
+R046,Monday,0,201,233,46,Cafe,1,35,101
+R009,Monday,0,141,161,8,Fast Food,0,38,57
+R007,Thursday,0,164,214,35,Restaurant,0,18,73
+R011,Thursday,0,201,236,46,Restaurant,0,28,90
+R004,Sunday,1,173,214,19,Fast Food,0,23,81
+R012,Monday,0,181,236,36,Restaurant,0,19,114
+R037,Friday,0,135,185,23,Cafe,1,32,95
+R022,Tuesday,0,197,243,21,Fast Food,0,18,80
+R019,Friday,0,176,197,44,Fast Food,1,28,85
+R012,Tuesday,0,202,227,20,Restaurant,0,30,80
+R049,Wednesday,0,164,188,42,Fast Food,0,26,58
+R045,Tuesday,0,95,142,12,Cafe,0,23,69
+R033,Saturday,1,233,245,45,Cafe,0,37,78
+R009,Thursday,0,119,153,52,Fast Food,0,31,60
+R031,Sunday,1,289,346,18,Restaurant,0,34,120
+R046,Wednesday,0,99,140,12,Restaurant,0,36,62
+R011,Wednesday,0,213,246,12,Fast Food,0,40,74
+R006,Friday,0,194,250,8,Cafe,0,34,100
+R037,Monday,0,198,246,56,Cafe,0,30,106
+R001,Saturday,1,202,211,7,Cafe,0,40,69
+R004,Monday,0,200,207,23,Cafe,0,22,40
+R047,Saturday,1,265,332,33,Cafe,1,39,114
+R042,Sunday,1,206,222,39,Cafe,0,25,49
+R049,Monday,0,210,234,48,Fast Food,1,25,100
+R010,Wednesday,0,128,179,53,Restaurant,0,39,86
+R050,Monday,0,141,159,9,Restaurant,0,32,45
+R046,Sunday,1,171,243,7,Cafe,1,24,105
+R009,Friday,0,154,173,57,Fast Food,0,36,55
+R044,Sunday,1,207,231,14,Fast Food,0,31,76
+R004,Friday,0,147,211,48,Cafe,1,38,111
+R045,Thursday,0,184,198,24,Cafe,0,35,55
+R015,Wednesday,0,162,227,34,Restaurant,1,34,127
+R017,Tuesday,0,164,210,10,Cafe,0,20,79
+R013,Monday,0,148,177,48,Fast Food,0,20,75
+R049,Friday,0,135,170,18,Cafe,0,18,72
+R013,Saturday,1,187,240,35,Restaurant,0,30,80
+R036,Wednesday,0,152,181,34,Fast Food,0,27,72
+R033,Thursday,0,239,243,56,Fast Food,1,29,75
+R037,Sunday,1,251,256,6,Cafe,1,24,81
+R037,Sunday,1,203,243,46,Fast Food,0,26,76
+R032,Saturday,1,264,279,51,Cafe,0,22,64
+R032,Tuesday,0,218,264,8,Fast Food,0,20,72
+R043,Monday,0,81,112,13,Fast Food,0,20,45
+R001,Tuesday,0,260,264,28,Restaurant,1,18,77
+R001,Monday,0,215,266,22,Fast Food,0,18,97
+R045,Saturday,1,231,242,11,Fast Food,0,25,73
+R034,Wednesday,0,170,192,55,Cafe,0,29,49
+R030,Friday,0,142,191,19,Cafe,0,38,66
+R042,Sunday,1,146,213,29,Cafe,1,18,102
+R032,Sunday,1,262,317,26,Fast Food,0,34,89
+R015,Tuesday,0,201,223,7,Restaurant,0,35,61
+R003,Tuesday,0,160,166,18,Fast Food,0,40,30
+R005,Wednesday,0,175,203,20,Fast Food,1,30,67
+R045,Saturday,1,162,214,27,Restaurant,0,31,98
+R005,Wednesday,0,181,235,25,Restaurant,0,32,94
+R023,Friday,0,201,277,16,Fast Food,1,37,139
+R046,Monday,0,101,123,14,Cafe,0,30,48
+R007,Monday,0,81,105,33,Cafe,0,21,51
+R012,Thursday,0,220,255,40,Fast Food,1,20,99
+R039,Friday,0,163,223,29,Restaurant,0,31,101
+R006,Saturday,1,238,274,15,Fast Food,1,26,116
+R010,Monday,0,122,154,22,Cafe,0,33,53
+R024,Wednesday,0,143,194,45,Cafe,0,32,97
+R020,Monday,0,222,255,58,Fast Food,1,28,98
+R020,Wednesday,0,171,204,25,Restaurant,1,40,78
+R021,Thursday,0,151,208,55,Cafe,0,21,83
+R013,Friday,0,219,235,48,Fast Food,0,32,48
+R014,Thursday,0,205,240,49,Restaurant,1,38,105
+R043,Tuesday,0,246,293,29,Restaurant,1,36,124
+R035,Monday,0,172,221,56,Fast Food,0,21,83
+R043,Saturday,1,251,326,44,Restaurant,1,31,159
+R017,Tuesday,0,210,262,38,Fast Food,0,32,105
+R030,Sunday,1,247,274,6,Cafe,0,27,81
+R006,Monday,0,149,196,24,Cafe,1,33,93
+R029,Saturday,1,245,254,24,Restaurant,0,18,44
+R042,Monday,0,122,174,20,Fast Food,0,35,88
+R036,Thursday,0,198,217,56,Cafe,0,23,62
+R028,Thursday,0,144,186,44,Restaurant,1,30,103
+R014,Wednesday,0,96,137,11,Fast Food,0,29,65
+R030,Monday,0,147,194,60,Cafe,0,37,89
+R026,Friday,0,109,136,27,Cafe,0,39,49
+R020,Friday,0,101,149,13,Cafe,0,25,74
+R012,Wednesday,0,116,153,29,Cafe,0,36,67
+R012,Thursday,0,217,266,46,Restaurant,0,33,108
+R012,Wednesday,0,195,239,8,Cafe,0,33,99
+R025,Friday,0,255,320,36,Cafe,1,32,129
+R037,Monday,0,136,159,7,Cafe,0,35,57
+R050,Thursday,0,206,246,37,Restaurant,0,26,75
+R024,Friday,0,90,143,51,Cafe,0,31,86
+R042,Sunday,1,192,252,7,Cafe,0,29,86
+R006,Thursday,0,110,164,56,Restaurant,0,36,80
+R046,Friday,0,189,204,44,Restaurant,0,24,48
+R037,Wednesday,0,216,238,43,Fast Food,0,28,51
+R019,Wednesday,0,148,207,37,Fast Food,0,22,80
+R027,Monday,0,150,210,46,Restaurant,0,25,107
+R021,Sunday,1,250,335,48,Cafe,1,38,172
+R025,Thursday,0,151,211,55,Restaurant,1,26,109
+R030,Thursday,0,163,205,5,Fast Food,0,32,71
+R045,Wednesday,0,96,151,39,Cafe,0,31,73
+R032,Wednesday,0,162,220,23,Cafe,0,36,82
+R022,Saturday,1,124,135,45,Cafe,0,21,32
+R011,Thursday,0,196,201,32,Restaurant,0,38,56
+R018,Monday,0,172,193,10,Cafe,0,19,60
+R020,Saturday,1,196,242,10,Fast Food,0,18,98
+R005,Tuesday,0,137,175,48,Cafe,0,18,68
+R008,Sunday,1,262,275,35,Restaurant,0,30,92
+R007,Monday,0,188,249,24,Restaurant,1,39,121
+R040,Saturday,1,180,207,51,Restaurant,0,31,66
+R029,Sunday,1,212,228,13,Restaurant,1,28,60
+R018,Saturday,1,146,186,43,Fast Food,0,40,90
+R043,Wednesday,0,132,170,43,Fast Food,0,30,76
+R004,Sunday,1,262,289,12,Restaurant,1,20,84
+R024,Wednesday,0,156,196,60,Fast Food,1,39,111
+R050,Monday,0,84,126,9,Restaurant,0,24,68
+R004,Sunday,1,290,330,45,Fast Food,1,30,138
+R018,Monday,0,159,169,37,Restaurant,0,35,53
+R038,Saturday,1,145,194,32,Fast Food,0,19,90
+R028,Monday,0,196,240,43,Restaurant,0,39,80
+R048,Tuesday,0,110,115,50,Restaurant,0,23,35
+R023,Friday,0,212,267,57,Fast Food,0,23,111
+R048,Sunday,1,224,236,54,Restaurant,0,31,76
+R005,Wednesday,0,99,135,34,Fast Food,0,19,61
+R037,Tuesday,0,174,189,21,Restaurant,0,25,45
+R001,Monday,0,83,103,7,Cafe,0,30,31
+R012,Sunday,1,188,250,50,Fast Food,1,25,125
+R018,Sunday,1,165,193,12,Fast Food,0,23,72
+R034,Monday,0,182,191,34,Cafe,0,28,66
+R030,Monday,0,174,191,23,Fast Food,0,37,64
+R024,Friday,0,206,260,54,Restaurant,0,22,124
+R027,Monday,0,139,178,27,Fast Food,0,28,85
+R043,Thursday,0,158,169,18,Fast Food,0,31,45
+R004,Tuesday,0,194,210,7,Restaurant,1,20,62
+R041,Sunday,1,242,291,41,Restaurant,1,27,130
+R026,Saturday,1,213,246,22,Restaurant,0,24,95
+R050,Friday,0,156,161,11,Restaurant,1,31,66
+R050,Tuesday,0,195,219,34,Cafe,0,20,82
+R044,Wednesday,0,90,108,58,Cafe,0,20,41
+R023,Thursday,0,211,219,48,Cafe,0,23,77
+R026,Sunday,1,260,312,40,Restaurant,0,32,131
+R009,Monday,0,83,91,58,Restaurant,0,24,28
+R024,Saturday,1,168,210,21,Restaurant,0,20,89
+R042,Thursday,0,112,122,59,Cafe,0,19,31
+R004,Tuesday,0,211,291,51,Cafe,1,39,149
+R014,Tuesday,0,150,172,33,Restaurant,0,37,53
+R016,Saturday,1,216,247,40,Cafe,0,20,90
+R009,Thursday,0,131,177,56,Fast Food,0,38,68
+R035,Sunday,1,192,263,50,Cafe,1,33,138
+R025,Wednesday,0,126,132,25,Fast Food,0,18,25
+R050,Wednesday,0,94,150,35,Fast Food,0,36,71
+R011,Monday,0,143,190,20,Cafe,0,25,77
+R025,Wednesday,0,124,140,20,Fast Food,0,40,48
+R038,Monday,0,170,211,41,Restaurant,0,33,80
+R012,Thursday,0,89,99,8,Restaurant,0,18,29
+R001,Wednesday,0,131,187,13,Cafe,0,28,95
+R010,Friday,0,116,170,12,Fast Food,0,20,82
+R043,Thursday,0,105,131,24,Cafe,0,23,46
+R028,Sunday,1,275,300,16,Fast Food,0,25,73
+R012,Thursday,0,158,209,49,Cafe,0,23,83
+R045,Friday,0,180,239,54,Fast Food,0,23,100
+R040,Tuesday,0,106,142,14,Cafe,0,25,63
+R021,Tuesday,0,102,159,50,Fast Food,0,32,95
+R014,Tuesday,0,97,124,21,Restaurant,0,19,52
+R047,Thursday,0,122,153,36,Cafe,0,35,64
+R031,Sunday,1,177,210,9,Restaurant,0,18,76
+R007,Monday,0,167,182,29,Restaurant,0,35,38
+R006,Wednesday,0,203,253,6,Cafe,0,37,75
+R011,Monday,0,160,197,18,Restaurant,1,35,93
+R020,Tuesday,0,133,135,30,Fast Food,1,29,53
+R019,Sunday,1,244,255,6,Restaurant,0,38,70
+R006,Thursday,0,160,195,55,Cafe,1,26,106
+R012,Wednesday,0,177,205,16,Cafe,0,26,68
+R017,Tuesday,0,148,189,8,Restaurant,0,20,67
+R035,Thursday,0,192,241,8,Cafe,1,33,98
+R031,Wednesday,0,100,130,59,Fast Food,0,34,57
+R034,Sunday,1,154,207,33,Restaurant,0,24,79
+R009,Monday,0,188,198,48,Cafe,0,38,68
+R039,Wednesday,0,161,212,56,Restaurant,0,30,90
+R036,Wednesday,0,177,234,34,Restaurant,1,22,118
+R007,Friday,0,105,160,23,Fast Food,0,31,84
+R042,Thursday,0,230,267,16,Cafe,1,37,94
+R003,Thursday,0,201,256,20,Restaurant,1,18,119
+R020,Wednesday,0,205,264,49,Fast Food,0,25,122
+R048,Thursday,0,162,184,51,Cafe,0,24,64
+R027,Saturday,1,282,320,60,Cafe,0,34,87
+R005,Wednesday,0,209,239,13,Fast Food,0,23,86
+R013,Sunday,1,139,146,34,Restaurant,0,40,49
+R024,Sunday,1,260,290,45,Restaurant,0,25,95
+R039,Thursday,0,125,185,35,Fast Food,0,29,99
+R017,Saturday,1,151,157,29,Restaurant,0,36,32
+R014,Sunday,1,207,226,48,Restaurant,0,38,72
+R002,Sunday,1,142,155,46,Restaurant,0,25,55
+R020,Saturday,1,243,269,59,Cafe,1,32,110
+R038,Monday,0,81,118,47,Cafe,0,27,58
+R031,Monday,0,166,188,45,Cafe,0,26,57
+R042,Wednesday,0,128,142,38,Restaurant,0,37,48
+R021,Saturday,1,191,197,46,Cafe,0,26,35
+R026,Thursday,0,89,131,50,Fast Food,0,28,63
+R015,Saturday,1,286,341,35,Fast Food,0,34,129
+R011,Sunday,1,174,185,35,Restaurant,0,35,42
+R012,Saturday,1,236,246,19,Cafe,0,27,63
+R022,Wednesday,0,146,188,23,Cafe,0,33,88
+R041,Friday,0,98,133,17,Fast Food,0,39,59
+R020,Thursday,0,93,153,59,Restaurant,0,24,90
+R037,Thursday,0,116,141,60,Fast Food,0,20,58
+R041,Tuesday,0,197,238,8,Restaurant,1,23,89
+R032,Sunday,1,185,231,32,Fast Food,1,33,98
+R035,Tuesday,0,175,180,25,Fast Food,0,18,37
+R041,Saturday,1,187,236,27,Cafe,0,21,95
+R038,Wednesday,0,122,131,57,Restaurant,0,27,43
+R034,Friday,0,214,240,32,Fast Food,0,28,52
+R032,Wednesday,0,128,143,56,Cafe,0,25,56
+R009,Tuesday,0,85,127,37,Restaurant,0,29,61
+R003,Thursday,0,145,199,39,Fast Food,0,37,74
+R043,Monday,0,133,137,49,Restaurant,1,21,57
+R045,Tuesday,0,132,181,48,Fast Food,0,27,85
+R007,Saturday,1,260,304,43,Fast Food,0,31,85
+R007,Friday,0,142,191,12,Restaurant,1,24,82
+R023,Saturday,1,265,311,7,Fast Food,1,33,114
+R001,Saturday,1,168,222,41,Fast Food,1,34,116
+R017,Saturday,1,198,221,21,Cafe,0,21,54
+R003,Sunday,1,234,289,48,Cafe,1,19,141
+R043,Saturday,1,174,201,33,Fast Food,0,20,71
+R022,Tuesday,0,109,139,30,Cafe,0,30,52
+R031,Sunday,1,258,314,15,Restaurant,0,40,98
+R011,Monday,0,217,287,35,Fast Food,1,30,112
+R044,Sunday,1,195,233,12,Cafe,1,26,77
+R046,Sunday,1,293,345,41,Fast Food,0,39,95
+R034,Friday,0,104,136,47,Fast Food,0,33,64
+R044,Saturday,1,217,275,57,Fast Food,0,18,104
+R011,Friday,0,200,259,36,Restaurant,0,33,112
+R022,Wednesday,0,137,164,19,Fast Food,1,20,77
+R006,Sunday,1,265,290,12,Cafe,0,21,85
+R003,Friday,0,220,225,57,Restaurant,0,34,55
+R042,Saturday,1,247,275,57,Restaurant,0,32,94
+R050,Friday,0,228,277,47,Cafe,1,39,130
+R023,Sunday,1,219,257,28,Fast Food,0,19,69
+R032,Tuesday,0,184,195,21,Fast Food,0,24,65
+R026,Tuesday,0,197,254,55,Restaurant,0,21,95
+R003,Saturday,1,190,223,34,Fast Food,0,33,95
+R048,Monday,0,190,248,42,Cafe,0,40,100
+R047,Sunday,1,148,177,47,Fast Food,0,34,55
+R027,Friday,0,143,165,30,Cafe,0,32,46
+R009,Thursday,0,211,235,58,Fast Food,0,40,65
+R036,Saturday,1,177,195,44,Fast Food,0,39,65
+R044,Tuesday,0,125,162,39,Fast Food,0,40,77
+R023,Friday,0,256,282,41,Fast Food,1,31,76
+R002,Thursday,0,117,125,47,Restaurant,0,26,33
+R011,Wednesday,0,144,158,58,Restaurant,0,24,44
+R003,Wednesday,0,195,206,44,Fast Food,0,38,54
+R016,Friday,0,197,248,47,Restaurant,1,39,111
+R001,Saturday,1,186,230,60,Cafe,0,38,83
+R042,Wednesday,0,219,271,43,Restaurant,0,27,105
+R044,Monday,0,127,143,52,Fast Food,0,30,61
+R018,Friday,0,147,160,15,Fast Food,0,18,50
+R046,Tuesday,0,90,104,25,Fast Food,0,38,33
+R043,Wednesday,0,205,260,41,Fast Food,0,20,91
+R021,Friday,0,136,152,38,Restaurant,0,31,48
+R026,Monday,0,169,188,18,Fast Food,0,28,60
+R014,Sunday,1,275,315,57,Fast Food,0,21,94
+R029,Tuesday,0,169,193,48,Cafe,1,26,78
+R002,Friday,0,226,234,56,Fast Food,1,27,55
+R021,Friday,0,101,112,15,Fast Food,0,38,42
+R043,Saturday,1,207,239,58,Restaurant,0,35,68
+R048,Sunday,1,262,319,9,Fast Food,0,18,113
+R022,Monday,0,102,111,8,Restaurant,0,35,40
+R015,Wednesday,0,231,253,33,Fast Food,1,18,86
+R035,Monday,0,96,149,52,Fast Food,0,40,73
+R023,Friday,0,107,130,55,Fast Food,0,37,62
+R049,Thursday,0,177,207,57,Fast Food,0,33,86
+R015,Tuesday,0,180,235,56,Fast Food,0,38,112
+R044,Sunday,1,205,245,60,Fast Food,0,21,109
+R037,Friday,0,180,219,40,Restaurant,0,24,73
+R047,Wednesday,0,134,165,46,Fast Food,0,23,73
+R040,Sunday,1,186,198,16,Fast Food,0,35,53
+R036,Monday,0,154,201,9,Cafe,0,24,72
+R032,Wednesday,0,171,184,47,Fast Food,0,21,62
+R005,Tuesday,0,161,197,33,Cafe,0,40,70
+R037,Friday,0,173,229,25,Cafe,0,18,101
+R015,Saturday,1,238,296,28,Restaurant,0,33,112
+R023,Sunday,1,219,259,11,Restaurant,0,26,70
+R009,Friday,0,130,151,51,Fast Food,0,20,44
+R033,Saturday,1,154,196,30,Fast Food,0,19,76
+R035,Friday,0,200,246,54,Restaurant,0,30,106
+R050,Friday,0,154,167,34,Fast Food,0,30,53
+R001,Saturday,1,210,258,15,Fast Food,0,32,107
+R037,Friday,0,117,169,51,Cafe,0,19,89
+R032,Tuesday,0,96,117,28,Restaurant,0,39,50
+R024,Thursday,0,200,234,7,Restaurant,0,21,67
+R034,Saturday,1,227,248,42,Fast Food,0,30,66
+R024,Friday,0,99,137,21,Cafe,0,34,63
+R023,Thursday,0,203,246,5,Fast Food,0,32,98
+R005,Friday,0,151,169,14,Restaurant,0,29,48
+R008,Saturday,1,194,250,26,Fast Food,0,33,92
+R031,Tuesday,0,121,167,58,Cafe,0,25,90
+R037,Friday,0,121,134,45,Fast Food,0,36,52
+R011,Wednesday,0,126,164,30,Fast Food,0,39,60
+R006,Tuesday,0,194,237,35,Cafe,0,25,74
+R039,Tuesday,0,126,170,47,Fast Food,0,23,71
+R022,Thursday,0,97,116,29,Cafe,0,21,52
+R034,Sunday,1,282,313,57,Restaurant,0,23,97
+R040,Friday,0,89,144,39,Fast Food,0,20,79
+R009,Friday,0,271,321,5,Fast Food,1,29,102
+R015,Sunday,1,283,337,29,Cafe,0,31,136
+R031,Sunday,1,210,229,43,Fast Food,1,18,64
+R037,Friday,0,110,148,5,Cafe,0,40,54
+R027,Wednesday,0,107,121,32,Fast Food,0,26,32
+R028,Friday,0,206,263,22,Fast Food,1,35,110
+R012,Wednesday,0,203,224,24,Fast Food,0,40,69
+R009,Sunday,1,187,206,33,Fast Food,0,21,72
+R026,Sunday,1,231,275,49,Fast Food,0,23,103
+R041,Monday,0,128,184,14,Cafe,1,26,98
+R039,Monday,0,178,208,44,Fast Food,0,40,56
+R004,Sunday,1,194,230,33,Restaurant,0,39,63
+R034,Wednesday,0,129,136,55,Fast Food,0,37,50
+R003,Wednesday,0,141,187,5,Restaurant,0,26,67
+R023,Saturday,1,236,278,17,Fast Food,0,40,112
+R006,Friday,0,152,203,58,Fast Food,0,29,76
+R018,Tuesday,0,129,163,30,Fast Food,0,26,73
+R033,Monday,0,98,135,23,Cafe,0,34,51
+R035,Sunday,1,253,319,29,Fast Food,1,28,117
+R044,Thursday,0,87,122,12,Cafe,0,30,52
+R015,Saturday,1,188,219,27,Fast Food,0,40,61
+R016,Wednesday,0,103,133,48,Fast Food,0,20,57
+R012,Thursday,0,160,187,18,Fast Food,0,23,47
+R044,Tuesday,0,207,259,17,Restaurant,0,26,108
+R013,Sunday,1,212,239,14,Restaurant,0,20,64
+R043,Thursday,0,81,134,59,Fast Food,0,33,80
+R021,Thursday,0,150,186,16,Fast Food,0,30,77
+R037,Tuesday,0,147,153,56,Cafe,1,34,58
+R030,Monday,0,212,246,25,Fast Food,0,18,73
+R025,Friday,0,105,130,28,Fast Food,0,23,49
+R016,Wednesday,0,200,244,26,Cafe,0,33,91
+R027,Saturday,1,259,343,30,Cafe,1,22,127
+R007,Saturday,1,194,234,32,Cafe,0,22,72
+R048,Tuesday,0,252,285,5,Restaurant,1,38,98
+R032,Wednesday,0,144,184,59,Fast Food,0,30,89
+R011,Monday,0,135,192,21,Cafe,0,32,81
+R017,Wednesday,0,172,212,40,Cafe,0,18,84
+R023,Sunday,1,196,237,46,Fast Food,0,27,92
+R044,Friday,0,204,258,52,Cafe,0,30,98
+R030,Saturday,1,217,261,56,Cafe,1,36,107
+R006,Tuesday,0,167,186,25,Cafe,0,40,64
+R042,Thursday,0,195,212,54,Cafe,1,23,60
+R047,Tuesday,0,144,196,49,Fast Food,0,24,98
+R007,Monday,0,96,131,40,Restaurant,0,30,60
+R006,Monday,0,186,225,14,Restaurant,1,25,89
+R041,Tuesday,0,113,151,58,Restaurant,0,19,65
+R021,Sunday,1,288,384,39,Cafe,1,35,197
+R041,Saturday,1,254,299,45,Fast Food,0,29,103
+R015,Sunday,1,160,184,28,Cafe,0,22,67
+R001,Friday,0,114,141,23,Cafe,0,40,44
+R049,Thursday,0,156,161,54,Cafe,0,37,53
+R001,Friday,0,220,227,31,Fast Food,1,23,63
+R025,Tuesday,0,147,157,32,Fast Food,0,34,36
+R040,Sunday,1,197,243,52,Fast Food,0,31,105
+R005,Tuesday,0,173,185,12,Fast Food,1,26,61
+R013,Wednesday,0,84,98,8,Fast Food,0,23,24
+R019,Wednesday,0,112,162,33,Fast Food,0,25,86
+R001,Thursday,0,178,210,31,Cafe,1,40,77
+R006,Sunday,1,150,172,54,Cafe,0,35,61
+R013,Sunday,1,198,256,5,Restaurant,0,30,87
+R029,Tuesday,0,88,105,34,Fast Food,0,34,37
+R014,Thursday,0,179,227,24,Cafe,0,38,79
+R048,Friday,0,213,225,21,Cafe,0,24,64
+R004,Sunday,1,172,192,45,Cafe,0,18,72
+R018,Friday,0,110,140,55,Restaurant,0,19,59
+R045,Thursday,0,119,147,54,Restaurant,0,23,60
+R044,Friday,0,166,219,45,Restaurant,0,29,88
+R045,Friday,0,107,120,36,Restaurant,0,35,34
+R049,Wednesday,0,234,309,17,Restaurant,1,22,142
+R032,Saturday,1,289,336,39,Fast Food,1,23,123
+R047,Thursday,0,150,210,58,Fast Food,0,20,98
+R029,Wednesday,0,147,186,28,Cafe,0,38,73
+R047,Tuesday,0,84,128,59,Cafe,0,28,66
+R043,Friday,0,234,225,38,Fast Food,1,37,71
+R042,Wednesday,0,108,119,38,Fast Food,0,19,31
+R009,Tuesday,0,88,105,11,Cafe,0,21,44
+R042,Sunday,1,251,287,38,Fast Food,0,19,98
+R039,Saturday,1,128,146,46,Cafe,0,32,42
+R004,Wednesday,0,186,243,28,Fast Food,0,37,107
+R003,Saturday,1,147,156,18,Fast Food,0,21,34
+R035,Thursday,0,128,145,38,Fast Food,0,36,45
+R012,Friday,0,186,238,11,Fast Food,0,39,92
+R043,Thursday,0,158,162,55,Restaurant,1,39,74
+R023,Wednesday,0,280,292,59,Cafe,1,28,81
+R025,Sunday,1,342,338,28,Cafe,1,19,41
+R034,Tuesday,0,157,162,24,Restaurant,0,28,55
+R045,Sunday,1,215,252,40,Fast Food,0,21,106
+R023,Tuesday,0,115,136,28,Fast Food,0,25,54
+R020,Monday,0,182,223,18,Fast Food,0,28,69
+R012,Thursday,0,104,147,46,Cafe,0,36,73
+R050,Monday,0,192,261,57,Cafe,1,25,111
+R041,Sunday,1,210,234,38,Restaurant,0,35,69
+R021,Friday,0,184,218,8,Fast Food,1,37,77
+R015,Thursday,0,154,209,30,Restaurant,0,28,103
+R037,Saturday,1,209,234,21,Restaurant,1,40,95
+R031,Friday,0,130,166,30,Fast Food,0,35,63
+R048,Friday,0,183,226,9,Cafe,1,36,114
+R028,Wednesday,0,169,186,25,Cafe,0,27,65
+R023,Friday,0,193,237,14,Cafe,0,25,97
+R024,Tuesday,0,101,113,52,Restaurant,0,37,31
+R019,Monday,0,167,216,56,Restaurant,0,32,92
+R022,Tuesday,0,217,235,18,Fast Food,0,35,65
+R047,Tuesday,0,84,113,42,Fast Food,0,26,58
+R019,Tuesday,0,149,157,34,Fast Food,0,20,47
+R018,Saturday,1,242,258,23,Fast Food,1,34,53
+R021,Thursday,0,271,291,16,Restaurant,1,18,116
+R022,Thursday,0,180,232,15,Restaurant,0,39,96
+R041,Wednesday,0,140,177,22,Restaurant,0,30,58
+R002,Friday,0,179,195,14,Cafe,1,30,66
+R027,Tuesday,0,119,151,24,Fast Food,0,32,58
+R014,Saturday,1,182,221,48,Restaurant,0,27,76
+R034,Tuesday,0,190,244,14,Fast Food,0,28,111
+R035,Saturday,1,151,176,58,Restaurant,0,28,52
+R027,Thursday,0,157,190,52,Fast Food,0,22,63
+R007,Tuesday,0,127,133,53,Fast Food,0,37,37
+R015,Friday,0,139,158,48,Restaurant,0,20,49
+R031,Tuesday,0,208,267,43,Cafe,0,23,92
+R032,Thursday,0,115,130,17,Restaurant,0,31,34
+R001,Wednesday,0,185,204,52,Fast Food,0,24,80
+R029,Sunday,1,279,304,60,Cafe,0,31,96
+R003,Friday,0,177,228,25,Cafe,0,34,104
+R030,Sunday,1,135,173,39,Cafe,0,35,74
+R049,Saturday,1,134,157,33,Cafe,0,27,55
+R028,Wednesday,0,141,167,38,Restaurant,1,34,80
+R026,Thursday,0,219,260,6,Restaurant,1,24,76
+R017,Wednesday,0,121,171,51,Restaurant,0,21,77
+R041,Wednesday,0,101,139,50,Cafe,0,30,65
+R003,Sunday,1,174,215,60,Fast Food,0,23,72
+R012,Sunday,1,187,233,24,Fast Food,1,23,110
+R013,Monday,0,198,169,34,Cafe,1,37,13
+R014,Friday,0,201,235,31,Cafe,0,37,75
+R016,Friday,0,151,195,45,Fast Food,0,19,90
+R004,Saturday,1,201,215,59,Restaurant,0,28,46
+R004,Monday,0,186,202,15,Fast Food,0,37,50
+R045,Friday,0,125,159,52,Fast Food,0,19,77
+R020,Wednesday,0,229,227,57,Restaurant,1,27,62
+R045,Sunday,1,201,239,31,Fast Food,0,40,94
+R004,Monday,0,215,225,35,Fast Food,0,31,54
+R021,Wednesday,0,214,255,44,Cafe,0,37,88
+R034,Saturday,1,268,324,16,Fast Food,0,40,123
+R013,Monday,0,110,116,34,Fast Food,0,24,27
+R027,Thursday,0,91,117,27,Fast Food,0,18,46
+R045,Wednesday,0,145,200,9,Cafe,0,34,84
+R050,Monday,0,165,216,26,Cafe,1,18,88
+R022,Sunday,1,239,274,35,Restaurant,0,33,105
+R030,Sunday,1,268,302,55,Cafe,0,34,107
+R047,Saturday,1,225,264,6,Restaurant,0,29,104
+R010,Wednesday,0,87,113,29,Fast Food,0,36,46
+R012,Friday,0,109,169,55,Cafe,0,40,101
+R027,Monday,0,207,227,28,Cafe,0,24,65
+R012,Monday,0,175,230,7,Restaurant,0,32,91
+R031,Friday,0,119,136,26,Cafe,0,28,53
+R007,Sunday,1,285,298,18,Fast Food,0,32,79
+R034,Monday,0,81,105,7,Fast Food,0,28,42
+R003,Monday,0,213,267,47,Fast Food,0,18,101
+R020,Saturday,1,183,200,17,Cafe,0,35,63
+R029,Saturday,1,157,171,15,Cafe,0,18,34
+R036,Friday,0,106,124,39,Cafe,0,26,52
+R046,Sunday,1,218,238,15,Restaurant,0,37,49
+R035,Thursday,0,92,105,6,Cafe,0,21,34
+R006,Thursday,0,239,238,50,Fast Food,1,27,73
+R046,Sunday,1,251,304,53,Cafe,0,20,95
+R045,Thursday,0,154,172,24,Fast Food,1,25,76
+R024,Thursday,0,126,175,47,Cafe,0,32,82
+R005,Thursday,0,108,135,35,Cafe,0,27,48
+R039,Friday,0,112,149,11,Cafe,0,28,60
+R005,Sunday,1,256,314,30,Fast Food,1,25,131
+R025,Monday,0,214,241,57,Fast Food,1,28,88
+R012,Saturday,1,176,226,41,Cafe,0,36,88
+R021,Friday,0,104,161,33,Restaurant,0,30,91
+R007,Saturday,1,227,263,46,Fast Food,0,20,101
+R009,Friday,0,80,133,14,Fast Food,0,32,71
+R025,Friday,0,194,211,18,Fast Food,0,27,56
+R044,Wednesday,0,191,241,27,Restaurant,0,37,74
+R026,Sunday,1,160,168,28,Fast Food,0,18,38
+R023,Monday,0,209,257,6,Restaurant,1,38,115
+R026,Thursday,0,191,230,18,Fast Food,0,33,93
+R036,Thursday,0,172,230,31,Restaurant,0,39,110
+R001,Monday,0,112,123,51,Cafe,1,22,56
+R030,Sunday,1,312,321,34,Fast Food,1,30,96
+R028,Friday,0,81,122,36,Fast Food,0,40,63
+R027,Friday,0,216,207,7,Fast Food,1,36,43
+R010,Saturday,1,292,346,22,Cafe,0,34,93
+R006,Tuesday,0,200,245,52,Fast Food,0,39,87
+R038,Wednesday,0,142,171,39,Restaurant,1,33,76
+R027,Wednesday,0,155,178,15,Restaurant,0,36,64
+R041,Thursday,0,123,164,8,Fast Food,0,37,79
+R032,Monday,0,112,149,9,Cafe,0,22,58
+R018,Sunday,1,175,227,12,Fast Food,0,36,80
+R043,Thursday,0,174,230,16,Cafe,0,33,104
+R034,Sunday,1,139,149,14,Fast Food,0,33,33
+R027,Sunday,1,223,270,33,Fast Food,0,24,93
+R023,Monday,0,147,200,57,Restaurant,0,23,92
+R031,Wednesday,0,201,253,53,Fast Food,0,30,92
+R025,Thursday,0,147,161,38,Cafe,0,27,36
+R029,Thursday,0,160,198,48,Restaurant,0,35,73
+R028,Friday,0,149,175,22,Cafe,0,26,55
+R026,Thursday,0,141,192,48,Fast Food,0,34,91
+R045,Tuesday,0,160,200,5,Fast Food,0,20,88
+R007,Friday,0,106,154,33,Cafe,0,27,79
+R003,Monday,0,103,111,43,Fast Food,0,37,32
+R046,Monday,0,158,192,43,Restaurant,1,21,79
+R019,Thursday,0,139,180,34,Cafe,1,23,79
+R050,Monday,0,177,206,26,Restaurant,0,26,79
+R005,Thursday,0,157,204,30,Restaurant,1,35,85
+R040,Saturday,1,165,215,21,Restaurant,0,20,101
+R047,Wednesday,0,194,200,36,Restaurant,0,19,44
+R018,Tuesday,0,214,241,41,Restaurant,1,30,69
+R035,Tuesday,0,80,109,49,Cafe,0,36,52
+R023,Wednesday,0,157,187,8,Fast Food,0,29,62
+R022,Monday,0,197,250,54,Cafe,0,23,99
+R025,Saturday,1,177,226,29,Restaurant,0,33,104
+R041,Thursday,0,128,141,7,Restaurant,0,36,47
+R025,Monday,0,239,286,24,Cafe,1,28,126
+R026,Monday,0,188,219,46,Fast Food,1,36,92
+R003,Saturday,1,177,223,6,Cafe,0,25,75
+R009,Monday,0,124,169,8,Cafe,0,32,69
+R038,Monday,0,107,119,36,Fast Food,0,20,32
+R028,Wednesday,0,182,207,12,Fast Food,0,28,51
+R014,Sunday,1,158,174,26,Restaurant,0,26,62
+R027,Tuesday,0,174,214,15,Cafe,0,36,93
+R007,Sunday,1,255,270,6,Cafe,0,18,92
+R006,Saturday,1,208,257,56,Cafe,0,24,114
+R018,Friday,0,195,226,20,Restaurant,0,37,86
+R032,Friday,0,102,147,57,Cafe,0,31,84
+R016,Tuesday,0,110,148,11,Fast Food,0,35,61
+R030,Sunday,1,180,188,17,Restaurant,0,39,34
+R031,Thursday,0,125,140,47,Restaurant,0,38,51
+R014,Thursday,0,144,170,44,Cafe,0,21,54
+R035,Tuesday,0,120,175,6,Cafe,0,20,70
+R047,Thursday,0,163,194,17,Fast Food,0,25,57
+R021,Tuesday,0,105,125,52,Cafe,0,30,40
+R005,Thursday,0,204,212,32,Restaurant,0,37,55
+R025,Wednesday,0,114,148,51,Restaurant,0,26,71
+R009,Monday,0,144,163,13,Restaurant,1,23,54
+R019,Friday,0,120,175,55,Fast Food,0,36,76
+R015,Monday,0,185,244,38,Cafe,0,36,102
+R030,Wednesday,0,83,134,32,Fast Food,0,25,75
+R038,Tuesday,0,118,159,5,Cafe,0,19,54
+R047,Sunday,1,267,321,38,Cafe,1,33,132
+R045,Saturday,1,227,240,27,Cafe,0,38,40
+R002,Thursday,0,158,173,50,Cafe,0,32,55
+R009,Sunday,1,284,299,60,Cafe,1,38,121
+R034,Monday,0,155,187,53,Cafe,0,39,83
+R022,Saturday,1,156,204,28,Restaurant,0,30,88
+R040,Monday,0,173,201,16,Fast Food,0,35,58
+R014,Tuesday,0,222,249,39,Restaurant,1,24,78
+R021,Wednesday,0,148,185,48,Cafe,0,19,87
+R023,Thursday,0,258,304,38,Restaurant,1,35,101
+R040,Wednesday,0,96,113,34,Restaurant,0,30,34
+R019,Monday,0,107,122,22,Restaurant,0,33,47
+R014,Friday,0,85,108,31,Fast Food,0,33,47
+R029,Saturday,1,133,150,9,Restaurant,0,34,41
+R027,Friday,0,224,275,46,Cafe,1,40,120
+R030,Wednesday,0,113,168,24,Restaurant,0,25,81
+R019,Sunday,1,131,158,23,Cafe,0,37,46
+R046,Friday,0,153,169,16,Fast Food,0,23,57
+R003,Wednesday,0,112,145,21,Cafe,0,24,58
+R003,Saturday,1,213,227,28,Cafe,0,35,70
+R002,Thursday,0,207,261,14,Cafe,0,22,118
+R048,Friday,0,209,235,46,Fast Food,0,33,58
+R049,Friday,0,158,237,41,Fast Food,1,21,116
+R009,Saturday,1,158,164,30,Fast Food,0,32,47
+R021,Monday,0,129,171,38,Restaurant,0,24,86
+R035,Sunday,1,299,365,10,Fast Food,1,28,127
+R043,Wednesday,0,181,195,50,Cafe,0,30,62
+R019,Wednesday,0,169,193,33,Fast Food,0,24,55
+R029,Saturday,1,290,295,15,Fast Food,1,36,69
+R014,Wednesday,0,201,261,38,Cafe,0,36,95
+R006,Monday,0,184,229,22,Cafe,0,35,87
+R037,Sunday,1,157,173,58,Cafe,0,35,56
+R020,Sunday,1,218,258,52,Cafe,0,18,78
+R010,Wednesday,0,183,262,58,Fast Food,1,39,128
+R012,Thursday,0,166,206,12,Cafe,1,29,90
+R017,Saturday,1,275,332,12,Cafe,0,26,132
+R004,Tuesday,0,161,195,49,Restaurant,0,23,88
+R024,Thursday,0,171,179,23,Cafe,0,34,56
+R041,Tuesday,0,104,147,53,Restaurant,0,28,65
+R044,Sunday,1,204,252,49,Fast Food,0,21,95
+R023,Sunday,1,146,159,38,Cafe,0,33,50
+R011,Monday,0,135,149,37,Restaurant,0,35,43
+R034,Sunday,1,340,355,49,Restaurant,1,21,74
+R031,Wednesday,0,217,261,28,Restaurant,1,28,120
+R002,Saturday,1,154,167,59,Fast Food,0,40,61
+R009,Tuesday,0,113,123,32,Fast Food,0,20,48
+R031,Sunday,1,222,239,11,Restaurant,0,33,80
+R017,Monday,0,96,120,47,Restaurant,0,21,43
+R014,Friday,0,131,147,47,Cafe,0,20,59
+R048,Wednesday,0,169,196,15,Fast Food,0,34,61
+R007,Sunday,1,146,164,50,Restaurant,0,23,43
+R035,Monday,0,148,187,37,Fast Food,1,36,91
+R012,Sunday,1,224,256,18,Fast Food,0,31,97
+R021,Monday,0,242,276,38,Restaurant,1,27,91
+R006,Wednesday,0,264,285,29,Cafe,1,27,87
+R015,Friday,0,184,207,59,Cafe,0,20,54
+R031,Saturday,1,215,220,48,Cafe,0,30,58
+R043,Saturday,1,138,152,30,Cafe,0,23,58
+R013,Wednesday,0,131,174,59,Cafe,0,25,69
+R047,Thursday,0,151,204,50,Fast Food,0,38,77
+R023,Thursday,0,183,219,37,Cafe,0,32,92
+R017,Thursday,0,207,226,45,Restaurant,0,21,57
+R005,Thursday,0,86,102,29,Fast Food,0,22,41
+R040,Monday,0,148,178,53,Fast Food,1,27,82
+R033,Wednesday,0,218,244,56,Fast Food,0,19,57
+R008,Thursday,0,244,242,59,Cafe,1,19,85
+R046,Tuesday,0,256,305,13,Cafe,1,21,118
+R043,Friday,0,218,259,35,Cafe,0,34,109
+R017,Thursday,0,176,220,48,Cafe,0,28,102
+R038,Monday,0,112,170,28,Cafe,0,38,88
+R007,Thursday,0,168,195,31,Cafe,0,39,74
+R016,Saturday,1,226,236,49,Restaurant,0,21,70
+R002,Friday,0,219,222,34,Fast Food,1,31,83
+R038,Monday,0,161,190,41,Cafe,0,36,81
+R032,Monday,0,132,158,36,Fast Food,0,23,55
+R024,Thursday,0,131,167,45,Restaurant,0,27,75
+R020,Friday,0,182,238,19,Fast Food,0,40,82
+R007,Friday,0,213,221,9,Fast Food,1,29,54
+R033,Sunday,1,213,260,39,Cafe,0,31,99
+R040,Friday,0,196,243,53,Fast Food,0,18,89
+R034,Sunday,1,230,289,18,Fast Food,1,35,111
+R037,Saturday,1,158,175,28,Cafe,0,25,64
+R044,Sunday,1,213,244,25,Restaurant,0,31,87
+R019,Saturday,1,202,242,43,Restaurant,1,22,111
+R020,Thursday,0,204,244,32,Cafe,0,24,99
+R009,Monday,0,146,201,56,Cafe,0,38,82
+R047,Thursday,0,85,93,60,Restaurant,0,37,38
+R005,Thursday,0,201,255,47,Restaurant,1,21,107
+R034,Saturday,1,260,296,10,Restaurant,0,28,98
+R038,Saturday,1,256,308,20,Cafe,0,22,127
+R014,Wednesday,0,192,223,21,Fast Food,0,33,72
+R045,Monday,0,161,200,32,Cafe,0,26,63
+R010,Wednesday,0,201,251,28,Cafe,0,38,76
+R039,Monday,0,93,142,55,Fast Food,0,26,75
+R020,Saturday,1,289,277,39,Restaurant,1,30,40
+R020,Monday,0,200,204,18,Restaurant,1,38,56
+R018,Sunday,1,220,280,35,Fast Food,1,31,101
+R011,Saturday,1,208,217,27,Cafe,0,32,47
+R049,Monday,0,127,172,33,Fast Food,0,18,77
+R041,Wednesday,0,160,201,10,Restaurant,0,25,74
+R050,Sunday,1,231,296,31,Cafe,1,22,142
+R019,Tuesday,0,145,188,28,Restaurant,1,25,95
+R036,Saturday,1,173,207,17,Cafe,0,19,75
+R028,Friday,0,146,160,10,Cafe,0,36,56
+R046,Friday,0,218,279,34,Fast Food,1,40,136
+R019,Saturday,1,260,273,32,Restaurant,0,27,58
+R013,Thursday,0,126,157,55,Restaurant,0,27,53
+R016,Friday,0,220,235,28,Fast Food,1,33,95
+R045,Thursday,0,192,220,29,Fast Food,1,20,92
+R004,Wednesday,0,140,175,27,Fast Food,0,18,74
+R040,Thursday,0,157,187,47,Cafe,0,35,83
+R012,Wednesday,0,151,185,36,Cafe,1,28,81
+R010,Wednesday,0,146,201,7,Restaurant,1,29,87
+R017,Friday,0,147,185,25,Cafe,0,28,64
+R032,Sunday,1,206,274,47,Fast Food,1,22,145
+R003,Thursday,0,173,212,50,Cafe,1,19,103
+R030,Thursday,0,108,167,51,Restaurant,0,29,97
+R019,Tuesday,0,123,175,37,Cafe,0,36,70
+R001,Friday,0,152,198,9,Restaurant,1,18,92
+R026,Wednesday,0,107,165,25,Restaurant,0,20,84
+R046,Saturday,1,261,306,22,Fast Food,0,28,76
+R042,Friday,0,195,220,51,Fast Food,0,24,57
+R042,Wednesday,0,162,218,8,Fast Food,0,35,75
+R025,Monday,0,207,224,16,Restaurant,1,24,92
+R019,Saturday,1,156,180,36,Cafe,0,39,57
+R023,Saturday,1,201,244,17,Cafe,1,26,101
+R006,Sunday,1,266,307,16,Cafe,1,34,124
+R044,Tuesday,0,119,155,38,Fast Food,0,27,66
+R006,Sunday,1,251,265,13,Fast Food,0,25,65
+R019,Friday,0,92,132,9,Restaurant,0,34,61
+R007,Thursday,0,144,171,21,Fast Food,0,34,73
+R048,Saturday,1,239,294,16,Cafe,0,20,109
+R046,Wednesday,0,219,238,51,Cafe,1,28,60
+R014,Tuesday,0,100,152,43,Cafe,0,31,78
+R001,Thursday,0,158,178,15,Fast Food,1,30,62
+R020,Friday,0,211,246,48,Fast Food,1,22,111
+R008,Sunday,1,158,175,59,Restaurant,0,33,52
+R042,Tuesday,0,191,249,45,Fast Food,0,20,110
+R030,Tuesday,0,201,233,6,Restaurant,0,22,63
+R029,Thursday,0,200,206,60,Cafe,0,24,64
+R026,Monday,0,211,221,11,Fast Food,1,36,64
+R003,Thursday,0,216,283,37,Fast Food,1,19,132
+R037,Wednesday,0,123,169,46,Cafe,1,37,82
+R029,Saturday,1,222,237,23,Fast Food,0,33,70
+R015,Friday,0,164,216,48,Cafe,1,40,114
+R044,Saturday,1,252,287,56,Restaurant,0,27,84
+R006,Saturday,1,267,327,17,Restaurant,1,31,112
+R020,Tuesday,0,133,173,8,Restaurant,0,26,72
+R011,Tuesday,0,208,215,56,Restaurant,0,31,73
+R015,Monday,0,137,173,21,Cafe,0,19,59
+R036,Wednesday,0,118,177,49,Fast Food,0,40,101
+R029,Sunday,1,275,287,11,Fast Food,0,35,94
+R007,Tuesday,0,110,170,18,Cafe,0,27,80
+R049,Friday,0,207,258,60,Restaurant,0,38,108
+R009,Monday,0,131,164,31,Restaurant,0,33,68
+R033,Tuesday,0,144,183,28,Fast Food,1,39,98
+R015,Tuesday,0,189,220,31,Cafe,0,18,75
+R050,Monday,0,212,221,10,Cafe,0,30,32
+R011,Thursday,0,95,125,53,Restaurant,0,36,65
+R041,Saturday,1,261,292,30,Fast Food,0,28,66
+R001,Sunday,1,262,319,14,Fast Food,1,24,111
+R045,Wednesday,0,183,237,17,Cafe,0,19,92
+R025,Saturday,1,175,214,23,Restaurant,0,34,76
+R034,Wednesday,0,120,126,6,Fast Food,0,25,23
+R020,Saturday,1,250,262,51,Restaurant,0,26,63
+R023,Monday,0,131,201,46,Restaurant,1,18,116
+R048,Friday,0,216,275,43,Restaurant,0,27,118
+R046,Friday,0,115,165,29,Fast Food,0,21,81
+R038,Tuesday,0,218,231,11,Restaurant,1,20,86
+R031,Tuesday,0,251,258,28,Fast Food,1,34,61
+R038,Thursday,0,218,250,49,Cafe,1,34,118
+R009,Saturday,1,324,308,49,Restaurant,1,23,44
+R008,Friday,0,184,196,12,Cafe,0,19,49
+R008,Wednesday,0,179,256,24,Cafe,1,22,147
+R004,Wednesday,0,172,197,16,Fast Food,1,35,73
+R027,Thursday,0,209,266,33,Cafe,1,37,128
+R033,Saturday,1,275,308,47,Cafe,0,28,118
+R040,Saturday,1,238,257,30,Cafe,0,39,53
+R048,Wednesday,0,102,162,15,Fast Food,0,36,80
+R050,Saturday,1,224,270,12,Fast Food,0,24,72
+R035,Friday,0,145,155,38,Restaurant,1,21,50
+R002,Wednesday,0,157,206,58,Fast Food,1,37,101
+R032,Sunday,1,136,168,16,Cafe,0,34,67
+R017,Monday,0,109,120,39,Restaurant,0,22,45
+R050,Monday,0,119,143,31,Fast Food,0,19,50
+R021,Tuesday,0,112,176,8,Cafe,1,22,105
+R017,Thursday,0,110,118,17,Restaurant,0,33,32
+R033,Thursday,0,164,177,8,Cafe,1,20,66
+R041,Tuesday,0,84,106,40,Fast Food,0,25,41
+R042,Sunday,1,161,202,31,Cafe,0,38,78
+R010,Wednesday,0,273,281,55,Restaurant,1,19,117
+R040,Wednesday,0,122,127,8,Cafe,0,37,37
+R044,Thursday,0,169,227,45,Restaurant,0,19,110
+R035,Friday,0,97,121,10,Cafe,0,22,41
+R018,Thursday,0,133,177,37,Cafe,0,38,82
+R049,Saturday,1,242,262,47,Cafe,0,24,78
+R039,Wednesday,0,84,133,13,Fast Food,0,37,68
+R001,Saturday,1,225,274,49,Fast Food,1,20,96
+R035,Monday,0,251,283,12,Cafe,1,30,105
+R008,Thursday,0,174,191,33,Restaurant,0,18,47
+R044,Saturday,1,213,223,57,Fast Food,0,40,73
+R032,Wednesday,0,89,111,36,Fast Food,0,18,51
+R041,Thursday,0,138,223,22,Fast Food,1,24,122
+R005,Friday,0,112,164,9,Restaurant,0,36,68
+R034,Saturday,1,192,251,48,Restaurant,0,39,103
+R030,Monday,0,189,235,48,Fast Food,0,28,94
+R027,Wednesday,0,154,212,38,Cafe,1,19,94
+R004,Wednesday,0,187,226,33,Cafe,0,30,92
+R006,Friday,0,110,173,19,Fast Food,1,24,109
+R005,Saturday,1,135,170,32,Restaurant,0,26,73
+R031,Tuesday,0,167,225,8,Cafe,0,20,84
+R040,Thursday,0,104,149,33,Fast Food,0,20,60
+R003,Thursday,0,160,219,49,Restaurant,0,19,85
+R029,Monday,0,157,201,45,Cafe,0,21,76
+R036,Monday,0,155,214,29,Cafe,0,37,87
+R015,Sunday,1,141,170,34,Cafe,0,28,58
