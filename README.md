@@ -764,27 +764,27 @@ A donation record is then created in MySQL.
 
 ---
 
-# 📸 Application Screens
+## 📸 Application Screens
 
-## 🤖 AI Prediction & NGO Matching
+### 🤖 AI Food Surplus Prediction & NGO Matching
 
-The prediction interface allows restaurants to enter operational data and receive an AI-based surplus prediction along with the most suitable NGO.
+Restaurants can enter operational data to predict food surplus and find the most suitable NGO based on distance, capacity, and urgency.
 
 ![FoodLink AI Prediction](screenshots/prediction.png)
 
 ---
 
-## 📊 Donation Dashboard
+### 📊 Donation Management Dashboard
 
-The dashboard provides an overview of donations and allows users to track and update donation status.
+The dashboard provides an overview of donations with real-time status tracking including Pending, Accepted, Picked Up, and Completed states.
 
 ![FoodLink AI Dashboard](screenshots/dashboard.png)
 
 ---
 
-## 📚 Swagger API Documentation
+### 📚 Interactive REST API Documentation
 
-FastAPI provides interactive API documentation for testing and exploring the backend endpoints.
+FastAPI Swagger UI provides interactive documentation for testing and exploring the FoodLink AI backend APIs.
 
 ![FoodLink AI Swagger](screenshots/swagger.png)
 
