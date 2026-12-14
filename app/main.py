@@ -97,7 +97,10 @@ def get_db_connection():
 
 class RestaurantRequest(BaseModel):
 
-    restaurant_id: str
+    restaurant_id: str = Field(
+        ...,
+        min_length=1
+    )
 
     day_of_week: str
 
@@ -271,6 +274,29 @@ def predict_food_surplus(data: RestaurantRequest):
 def match_ngo(data: RestaurantRequest):
 
     request_data = data.model_dump()
+
+    # Validate that the restaurant exists before creating a donation.
+    validation_connection = get_db_connection()
+    validation_cursor = validation_connection.cursor()
+
+    validation_cursor.execute(
+        """
+        SELECT restaurant_id
+        FROM restaurants
+        WHERE restaurant_id = %s
+        """,
+        (request_data["restaurant_id"],)
+    )
+
+    restaurant = validation_cursor.fetchone()
+    validation_cursor.close()
+    validation_connection.close()
+
+    if restaurant is None:
+        raise HTTPException(
+            status_code=404,
+            detail="Restaurant ID not found. Please enter a registered restaurant ID."
+        )
 
     # The ML model was trained without food_type, so exclude it.
     prediction_data = data.model_dump(exclude={"food_type"})
