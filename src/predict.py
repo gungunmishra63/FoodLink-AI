@@ -34,7 +34,10 @@ def predict_surplus(restaurant_data):
 
     data = pd.DataFrame([restaurant_data])
 
-    prediction = model.predict(data)[0]
+    prediction = float(model.predict(data)[0])
+
+    # Surplus meals cannot be negative.
+    prediction = max(0.0, prediction)
 
     level = get_surplus_level(prediction)
 
