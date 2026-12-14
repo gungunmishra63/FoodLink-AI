@@ -379,16 +379,18 @@ def match_ngo(data: RestaurantRequest):
         (
             restaurant_id,
             ngo_id,
+            food_type,
             surplus_meals,
             urgency_level,
             donation_status
         )
         VALUES
-        (%s, %s, %s, %s, %s)
+        (%s, %s, %s, %s, %s, %s)
         """,
         (
             request_data["restaurant_id"],
             best_ngo["ngo_id"],
+            request_data["food_type"],
             float(surplus),
             str(surplus_level),
             "PENDING"
@@ -436,6 +438,7 @@ def get_donations():
             r.restaurant_name,
             d.ngo_id,
             n.ngo_name,
+            d.food_type,
             d.surplus_meals,
             d.urgency_level,
             d.donation_status,
