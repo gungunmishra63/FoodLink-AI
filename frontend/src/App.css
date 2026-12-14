@@ -732,3 +732,143 @@ footer span {
   }
 
 }
+
+/* ==========================================
+   ANALYTICS
+========================================== */
+
+.analytics-stats {
+  margin-top: 24px;
+}
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0;
+}
+
+.analytics-card {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 7px 25px rgba(0,0,0,0.06);
+  min-width: 0;
+}
+
+.analytics-card h2 {
+  margin: 0 0 6px;
+  font-size: 19px;
+}
+
+.analytics-subtitle {
+  margin: 0 0 22px;
+  color: #64748b;
+  font-size: 13px;
+}
+
+.bar-chart {
+  height: 210px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-around;
+  gap: 12px;
+  padding-top: 12px;
+}
+
+.bar-item {
+  height: 100%;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 7px;
+  min-width: 0;
+  font-size: 12px;
+}
+
+.bar-track {
+  width: min(42px, 80%);
+  height: 145px;
+  background: #ecfdf5;
+  border-radius: 8px 8px 0 0;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.bar-fill {
+  width: 100%;
+  min-height: 3px;
+  background: #16a34a;
+  border-radius: 8px 8px 0 0;
+}
+
+.bar-item span {
+  color: #64748b;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+.breakdown-row {
+  margin: 17px 0;
+}
+
+.breakdown-label,
+.simple-list-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  font-size: 13px;
+}
+
+.breakdown-label {
+  margin-bottom: 8px;
+}
+
+.progress-track {
+  width: 100%;
+  height: 9px;
+  background: #f1f5f9;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #16a34a;
+  border-radius: 20px;
+}
+
+.simple-list-row {
+  padding: 13px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.simple-list-row:last-child {
+  border-bottom: none;
+}
+
+.simple-list-row strong {
+  color: #475569;
+  text-align: right;
+  font-size: 12px;
+}
+
+.analytics-empty {
+  padding: 25px 10px;
+  color: #64748b;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  .analytics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .analytics-card {
+    padding: 20px;
+  }
+}
