@@ -431,6 +431,132 @@ def match_ngo(data: RestaurantRequest):
 
 
 # ==================================================
+# ANALYTICS SUMMARY
+# ==================================================
+
+@app.get("/analytics/summary")
+def get_analytics_summary():
+
+    connection = get_db_connection()
+    cursor = connection.cursor(dictionary=True)
+
+    try:
+        # Key donation and meal impact metrics.
+        cursor.execute(
+            """
+            SELECT
+                COUNT(*) AS total_donations,
+                COALESCE(SUM(surplus_meals), 0) AS total_surplus_meals,
+                COALESCE(
+                    SUM(
+                        CASE
+                            WHEN donation_status = 'COMPLETED'
+                            THEN surplus_meals
+                            ELSE 0
+                        END
+                    ),
+                    0
+                ) AS meals_rescued
+            FROM donations
+            """
+        )
+        totals = cursor.fetchone()
+
+        # Donation count grouped by current status.
+        cursor.execute(
+            """
+            SELECT
+                donation_status AS status,
+                COUNT(*) AS donation_count
+            FROM donations
+            GROUP BY donation_status
+            ORDER BY donation_status
+            """
+        )
+        status_breakdown = cursor.fetchall()
+
+        # Monthly donation and rescued-meal trend for the last six months.
+        cursor.execute(
+            """
+            SELECT
+                DATE_FORMAT(donation_time, '%Y-%m') AS month,
+                COUNT(*) AS donation_count,
+                COALESCE(SUM(surplus_meals), 0) AS surplus_meals,
+                COALESCE(
+                    SUM(
+                        CASE
+                            WHEN donation_status = 'COMPLETED'
+                            THEN surplus_meals
+                            ELSE 0
+                        END
+                    ),
+                    0
+                ) AS meals_rescued
+            FROM donations
+            WHERE donation_time >= DATE_SUB(
+                DATE_FORMAT(CURDATE(), '%Y-%m-01'),
+                INTERVAL 5 MONTH
+            )
+            GROUP BY DATE_FORMAT(donation_time, '%Y-%m')
+            ORDER BY month
+            """
+        )
+        monthly_trend = cursor.fetchall()
+
+        # Food categories represented in donation records.
+        cursor.execute(
+            """
+            SELECT
+                food_type,
+                COUNT(*) AS donation_count,
+                COALESCE(SUM(surplus_meals), 0) AS surplus_meals
+            FROM donations
+            GROUP BY food_type
+            ORDER BY donation_count DESC
+            """
+        )
+        food_type_breakdown = cursor.fetchall()
+
+        # NGOs with the highest number of donation records.
+        cursor.execute(
+            """
+            SELECT
+                n.ngo_name,
+                COUNT(d.donation_id) AS donation_count,
+                COALESCE(
+                    SUM(
+                        CASE
+                            WHEN d.donation_status = 'COMPLETED'
+                            THEN d.surplus_meals
+                            ELSE 0
+                        END
+                    ),
+                    0
+                ) AS meals_rescued
+            FROM ngos n
+            LEFT JOIN donations d
+                ON n.ngo_id = d.ngo_id
+            GROUP BY n.ngo_id, n.ngo_name
+            ORDER BY donation_count DESC, n.ngo_name
+            LIMIT 5
+            """
+        )
+        top_ngos = cursor.fetchall()
+
+        return {
+            "totals": totals,
+            "status_breakdown": status_breakdown,
+            "monthly_trend": monthly_trend,
+            "food_type_breakdown": food_type_breakdown,
+            "top_ngos": top_ngos
+        }
+
+    finally:
+        cursor.close()
+        connection.close()
+
+
+# ==================================================
 # GET ALL DONATIONS
 # ==================================================
 
