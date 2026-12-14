@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+mysql-connector-python
+python-dotenv
+pandas
+numpy
+scikit-learn
+joblib
+pydantic
