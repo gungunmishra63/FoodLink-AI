@@ -1,5 +1,6 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from typing import Literal
 import sys
 import os
 import mysql.connector
@@ -32,6 +33,7 @@ app = FastAPI(
     description="AI-powered food surplus prediction and NGO matching system",
     version="1.0"
 )
+
 # ==================================================
 # CORS CONFIGURATION
 # ==================================================
@@ -122,6 +124,8 @@ class RestaurantRequest(BaseModel):
 
     restaurant_type: str
 
+    food_type: Literal["Veg", "Non-Veg", "Dairy", "Bakery", "General"]
+
     event_day: int = Field(
         ...,
         ge=0,
@@ -151,26 +155,12 @@ def calculate_ngo_score(
     urgency
 ):
 
-    # ----------------------------------------------
-    # Distance Score
-    # ----------------------------------------------
-
     distance_score = 1 / (1 + distance)
-
-
-    # ----------------------------------------------
-    # Capacity Score
-    # ----------------------------------------------
 
     capacity_score = min(
         capacity / surplus,
         2
     ) / 2
-
-
-    # ----------------------------------------------
-    # Urgency Score
-    # ----------------------------------------------
 
     urgency_weights = {
         "LOW": 0.5,
@@ -182,11 +172,6 @@ def calculate_ngo_score(
         urgency,
         0.5
     )
-
-
-    # ----------------------------------------------
-    # Final Matching Score
-    # ----------------------------------------------
 
     score = (
         0.4 * distance_score
@@ -218,13 +203,9 @@ def home():
 def database_test():
 
     connection = get_db_connection()
-
     cursor = connection.cursor()
 
-    cursor.execute(
-        "SELECT DATABASE()"
-    )
-
+    cursor.execute("SELECT DATABASE()")
     result = cursor.fetchone()
 
     cursor.close()
@@ -244,10 +225,7 @@ def database_test():
 def get_ngos():
 
     connection = get_db_connection()
-
-    cursor = connection.cursor(
-        dictionary=True
-    )
+    cursor = connection.cursor(dictionary=True)
 
     cursor.execute(
         """
@@ -277,17 +255,12 @@ def get_ngos():
 # ==================================================
 
 @app.post("/predict")
-def predict_food_surplus(
-    data: RestaurantRequest
-):
+def predict_food_surplus(data: RestaurantRequest):
 
-    # Convert Pydantic model to dictionary
-    data = data.model_dump()
+    # food_type is used for NGO matching, not by the trained ML model.
+    prediction_data = data.model_dump(exclude={"food_type"})
 
-    # Run ML prediction
-    result = predict_surplus(data)
-
-    return result
+    return predict_surplus(prediction_data)
 
 
 # ==================================================
@@ -295,34 +268,22 @@ def predict_food_surplus(
 # ==================================================
 
 @app.post("/match-ngo")
-def match_ngo(
-    data: RestaurantRequest
-):
+def match_ngo(data: RestaurantRequest):
 
-    # Convert Pydantic model to dictionary
-    data = data.model_dump()
+    request_data = data.model_dump()
 
+    # The ML model was trained without food_type, so exclude it.
+    prediction_data = data.model_dump(exclude={"food_type"})
 
-    # ----------------------------------------------
-    # STEP 1: Predict Food Surplus
-    # ----------------------------------------------
-
-    prediction = predict_surplus(data)
+    # STEP 1: Predict food surplus
+    prediction = predict_surplus(prediction_data)
 
     surplus = prediction["predicted_surplus"]
-
     surplus_level = prediction["surplus_level"]
 
-
-    # ----------------------------------------------
-    # STEP 2: Get NGOs From MySQL
-    # ----------------------------------------------
-
+    # STEP 2: Get NGOs from MySQL
     connection = get_db_connection()
-
-    cursor = connection.cursor(
-        dictionary=True
-    )
+    cursor = connection.cursor(dictionary=True)
 
     cursor.execute(
         """
@@ -337,19 +298,24 @@ def match_ngo(
     )
 
     ngos = cursor.fetchall()
-
     cursor.close()
 
-
-    # ----------------------------------------------
-    # STEP 3: Find Suitable NGOs
-    # ----------------------------------------------
+    # STEP 3: Filter by food compatibility and capacity.
+    # An NGO with food_type='General' accepts every food category.
+    requested_food_type = request_data["food_type"]
 
     suitable_ngos = []
 
     for ngo in ngos:
 
-        if ngo["capacity_meals"] >= surplus:
+        accepts_food_type = (
+            ngo["food_type"] == "General"
+            or ngo["food_type"] == requested_food_type
+        )
+
+        has_enough_capacity = ngo["capacity_meals"] >= surplus
+
+        if accepts_food_type and has_enough_capacity:
 
             ngo["matching_score"] = calculate_ngo_score(
                 surplus,
@@ -360,11 +326,7 @@ def match_ngo(
 
             suitable_ngos.append(ngo)
 
-
-    # ----------------------------------------------
-    # STEP 4: No Suitable NGO
-    # ----------------------------------------------
-
+    # STEP 4: No suitable NGO
     if not suitable_ngos:
 
         connection.close()
@@ -373,24 +335,16 @@ def match_ngo(
             "predicted_surplus": float(surplus),
             "surplus_level": str(surplus_level),
             "best_ngo": None,
-            "message": "No suitable NGO found"
+            "message": "No suitable NGO found for this food type and surplus quantity"
         }
 
-
-    # ----------------------------------------------
-    # STEP 5: Select Best NGO
-    # ----------------------------------------------
-
+    # STEP 5: Select best NGO
     best_ngo = max(
         suitable_ngos,
         key=lambda ngo: ngo["matching_score"]
     )
 
-
-    # ----------------------------------------------
-    # STEP 6: Create Donation Record
-    # ----------------------------------------------
-
+    # STEP 6: Create donation record
     donation_cursor = connection.cursor()
 
     donation_cursor.execute(
@@ -407,7 +361,7 @@ def match_ngo(
         (%s, %s, %s, %s, %s)
         """,
         (
-            data["restaurant_id"],
+            request_data["restaurant_id"],
             best_ngo["ngo_id"],
             float(surplus),
             str(surplus_level),
@@ -416,22 +370,18 @@ def match_ngo(
     )
 
     connection.commit()
-
     donation_id = donation_cursor.lastrowid
 
     donation_cursor.close()
     connection.close()
 
-
-    # ----------------------------------------------
-    # STEP 7: Return Matching Result
-    # ----------------------------------------------
-
+    # STEP 7: Return matching result
     return {
         "donation_id": donation_id,
         "predicted_surplus": float(surplus),
         "surplus_level": str(surplus_level),
         "best_ngo": str(best_ngo["ngo_name"]),
+        "matched_food_type": best_ngo["food_type"],
         "distance_km": float(best_ngo["distance_km"]),
         "ngo_capacity": int(best_ngo["capacity_meals"]),
         "matching_score": round(
@@ -450,10 +400,7 @@ def match_ngo(
 def get_donations():
 
     connection = get_db_connection()
-
-    cursor = connection.cursor(
-        dictionary=True
-    )
+    cursor = connection.cursor(dictionary=True)
 
     cursor.execute(
         """
@@ -468,13 +415,10 @@ def get_donations():
             d.donation_status,
             d.donation_time
         FROM donations d
-
         LEFT JOIN restaurants r
             ON d.restaurant_id = r.restaurant_id
-
         LEFT JOIN ngos n
             ON d.ngo_id = n.ngo_id
-
         ORDER BY d.donation_id DESC
         """
     )
@@ -483,7 +427,6 @@ def get_donations():
 
     cursor.close()
     connection.close()
-
 
     return {
         "total_donations": len(donations),
@@ -496,15 +439,10 @@ def get_donations():
 # ==================================================
 
 @app.get("/donations/{donation_id}")
-def get_donation(
-    donation_id: int
-):
+def get_donation(donation_id: int):
 
     connection = get_db_connection()
-
-    cursor = connection.cursor(
-        dictionary=True
-    )
+    cursor = connection.cursor(dictionary=True)
 
     cursor.execute(
         """
@@ -519,13 +457,10 @@ def get_donation(
             d.donation_status,
             d.donation_time
         FROM donations d
-
         LEFT JOIN restaurants r
             ON d.restaurant_id = r.restaurant_id
-
         LEFT JOIN ngos n
             ON d.ngo_id = n.ngo_id
-
         WHERE d.donation_id = %s
         """,
         (donation_id,)
@@ -536,14 +471,11 @@ def get_donation(
     cursor.close()
     connection.close()
 
-
     if donation is None:
-
         raise HTTPException(
             status_code=404,
             detail="Donation not found"
         )
-
 
     return donation
 
@@ -558,10 +490,6 @@ def update_donation_status(
     data: DonationStatusRequest
 ):
 
-    # ----------------------------------------------
-    # Allowed Statuses
-    # ----------------------------------------------
-
     allowed_statuses = [
         "PENDING",
         "ACCEPTED",
@@ -570,13 +498,7 @@ def update_donation_status(
         "CANCELLED"
     ]
 
-
-    # ----------------------------------------------
-    # Validate Status
-    # ----------------------------------------------
-
     if data.status not in allowed_statuses:
-
         raise HTTPException(
             status_code=400,
             detail=(
@@ -587,19 +509,8 @@ def update_donation_status(
             )
         )
 
-
-    # ----------------------------------------------
-    # Connect Database
-    # ----------------------------------------------
-
     connection = get_db_connection()
-
     cursor = connection.cursor()
-
-
-    # ----------------------------------------------
-    # Check Donation Exists
-    # ----------------------------------------------
 
     cursor.execute(
         """
@@ -612,9 +523,7 @@ def update_donation_status(
 
     donation = cursor.fetchone()
 
-
     if donation is None:
-
         cursor.close()
         connection.close()
 
@@ -623,33 +532,18 @@ def update_donation_status(
             detail="Donation not found"
         )
 
-
-    # ----------------------------------------------
-    # Update Status
-    # ----------------------------------------------
-
     cursor.execute(
         """
         UPDATE donations
         SET donation_status = %s
         WHERE donation_id = %s
         """,
-        (
-            data.status,
-            donation_id
-        )
+        (data.status, donation_id)
     )
 
     connection.commit()
-
-
     cursor.close()
     connection.close()
-
-
-    # ----------------------------------------------
-    # Return Response
-    # ----------------------------------------------
 
     return {
         "donation_id": donation_id,
