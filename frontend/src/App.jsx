@@ -846,6 +846,7 @@ function App() {
                       <th>ID</th>
                       <th>Restaurant</th>
                       <th>NGO</th>
+                      <th>Food Type</th>
                       <th>Surplus</th>
                       <th>Urgency</th>
                       <th>Status</th>
@@ -892,6 +893,12 @@ function App() {
                           <td>
                             {
                               donation.ngo_name
+                            }
+                          </td>
+
+                          <td>
+                            {
+                              donation.food_type || "—"
                             }
                           </td>
 
