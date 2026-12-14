@@ -1,9 +1,21 @@
-import pandas as pd
-import joblib
+from pathlib import Path
 
+import joblib
+import pandas as pd
+
+
+# Resolve the model path from this file, not from the terminal's current directory.
+PROJECT_ROOT = Path(__file__).resolve().parent.parent
+MODEL_PATH = PROJECT_ROOT / "models" / "food_surplus_model.pkl"
+
+if not MODEL_PATH.is_file():
+    raise FileNotFoundError(
+        f"Trained model not found at: {MODEL_PATH}. "
+        "Make sure models/food_surplus_model.pkl exists in the project."
+    )
 
 # Load trained model
-model = joblib.load("models/food_surplus_model.pkl")
+model = joblib.load(MODEL_PATH)
 
 
 def get_surplus_level(surplus):
