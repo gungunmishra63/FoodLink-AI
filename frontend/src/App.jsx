@@ -14,6 +14,7 @@ function App() {
     meals_prepared: 220,
     previous_surplus: 25,
     restaurant_type: "Restaurant",
+    food_type: "Veg",
     event_day: 0,
     temperature: 30,
   });
@@ -418,6 +419,25 @@ function App() {
                     <option>Restaurant</option>
                     <option>Cafe</option>
                     <option>Fast Food</option>
+                  </select>
+                </div>
+
+
+                <div className="form-group">
+                  <label>
+                    Food Type
+                  </label>
+
+                  <select
+                    name="food_type"
+                    value={form.food_type}
+                    onChange={handleChange}
+                  >
+                    <option value="Veg">Veg</option>
+                    <option value="Non-Veg">Non-Veg</option>
+                    <option value="Dairy">Dairy</option>
+                    <option value="Bakery">Bakery</option>
+                    <option value="General">General</option>
                   </select>
                 </div>
 
