@@ -514,7 +514,7 @@ def update_donation_status(
 
     cursor.execute(
         """
-        SELECT donation_id
+        SELECT donation_status
         FROM donations
         WHERE donation_id = %s
         """,
@@ -530,6 +530,28 @@ def update_donation_status(
         raise HTTPException(
             status_code=404,
             detail="Donation not found"
+        )
+
+    current_status = donation[0]
+
+    allowed_transitions = {
+        "PENDING": ["ACCEPTED", "CANCELLED"],
+        "ACCEPTED": ["PICKED_UP", "CANCELLED"],
+        "PICKED_UP": ["COMPLETED"],
+        "COMPLETED": [],
+        "CANCELLED": []
+    }
+
+    if data.status not in allowed_transitions[current_status]:
+        cursor.close()
+        connection.close()
+
+        raise HTTPException(
+            status_code=400,
+            detail=(
+                f"Cannot change donation status from {current_status} "
+                f"to {data.status}"
+            )
         )
 
     cursor.execute(
