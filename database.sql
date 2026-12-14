@@ -36,6 +36,7 @@ CREATE TABLE IF NOT EXISTS donations (
     donation_id INT AUTO_INCREMENT PRIMARY KEY,
     restaurant_id VARCHAR(10),
     ngo_id INT,
+    food_type VARCHAR(50) NOT NULL DEFAULT 'General',
     surplus_meals FLOAT,
     urgency_level VARCHAR(20),
     donation_status VARCHAR(30) DEFAULT 'PENDING',
