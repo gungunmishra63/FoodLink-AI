@@ -21,6 +21,8 @@ function App() {
 
   const [result, setResult] = useState(null);
   const [donations, setDonations] = useState([]);
+  const [analytics, setAnalytics] = useState(null);
+  const [loadingAnalytics, setLoadingAnalytics] = useState(false);
   const [loading, setLoading] = useState(false);
   const [loadingDonations, setLoadingDonations] = useState(false);
   const [error, setError] = useState("");
@@ -130,12 +132,37 @@ function App() {
 
 
   // ==================================================
+  // GET ANALYTICS
+  // ==================================================
+
+  const fetchAnalytics = async () => {
+    setLoadingAnalytics(true);
+
+    try {
+      const response = await fetch(`${API_URL}/analytics/summary`);
+      const data = await response.json();
+
+      if (!response.ok) {
+        throw new Error(data.detail || "Unable to load analytics");
+      }
+
+      setAnalytics(data);
+    } catch (err) {
+      setError(err.message);
+    } finally {
+      setLoadingAnalytics(false);
+    }
+  };
+
+
+  // ==================================================
   // LOAD DONATIONS WHEN DASHBOARD OPENS
   // ==================================================
 
   useEffect(() => {
     if (page === "dashboard") {
       fetchDonations();
+      fetchAnalytics();
     }
   }, [page]);
 
@@ -682,7 +709,10 @@ function App() {
 
             <button
               className="refresh-btn"
-              onClick={fetchDonations}
+              onClick={() => {
+                fetchDonations();
+                fetchAnalytics();
+              }}
             >
               🔄 Refresh
             </button>
@@ -778,6 +808,92 @@ function App() {
 
           </div>
 
+
+          {/* ANALYTICS OVERVIEW */}
+
+          {loadingAnalytics ? (
+            <div className="loading">Loading analytics...</div>
+          ) : analytics ? (
+            <>
+              <section className="stats-grid analytics-stats">
+                <div className="stat-card">
+                  <div className="stat-icon">🍱</div>
+                  <div><p>Total Surplus Meals</p><h2>{Number(analytics.totals.total_surplus_meals).toLocaleString()}</h2></div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-icon">🌱</div>
+                  <div><p>Meals Rescued</p><h2>{Number(analytics.totals.meals_rescued).toLocaleString()}</h2></div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-icon">📈</div>
+                  <div><p>Rescue Rate</p><h2>{Number(analytics.totals.total_surplus_meals) > 0 ? ((Number(analytics.totals.meals_rescued) / Number(analytics.totals.total_surplus_meals)) * 100).toFixed(1) : "0.0"}%</h2></div>
+                </div>
+                <div className="stat-card">
+                  <div className="stat-icon">🤝</div>
+                  <div><p>Total Donations</p><h2>{analytics.totals.total_donations}</h2></div>
+                </div>
+              </section>
+
+              <div className="analytics-grid">
+                <section className="analytics-card">
+                  <h2>📅 Monthly Donation Trend</h2>
+                  <p className="analytics-subtitle">Donation records over the last six months</p>
+                  {analytics.monthly_trend.length ? (
+                    <div className="bar-chart">
+                      {analytics.monthly_trend.map((item) => {
+                        const maxCount = Math.max(...analytics.monthly_trend.map((entry) => Number(entry.donation_count)), 1);
+                        return (
+                          <div className="bar-item" key={item.month}>
+                            <strong>{item.donation_count}</strong>
+                            <div className="bar-track"><div className="bar-fill" style={{ height: `${(Number(item.donation_count) / maxCount) * 100}%` }} /></div>
+                            <span>{item.month}</span>
+                          </div>
+                        );
+                      })}
+                    </div>
+                  ) : <p className="analytics-empty">No monthly donation data yet.</p>}
+                </section>
+
+                <section className="analytics-card">
+                  <h2>📦 Donation Status</h2>
+                  <p className="analytics-subtitle">Current status of all donations</p>
+                  {analytics.status_breakdown.length ? analytics.status_breakdown.map((item) => {
+                    const percentage = Number(analytics.totals.total_donations) ? (Number(item.donation_count) / Number(analytics.totals.total_donations)) * 100 : 0;
+                    return (
+                      <div className="breakdown-row" key={item.status}>
+                        <div className="breakdown-label"><span>{item.status.replace("_", " ")}</span><strong>{item.donation_count}</strong></div>
+                        <div className="progress-track"><div className="progress-fill" style={{ width: `${percentage}%` }} /></div>
+                      </div>
+                    );
+                  }) : <p className="analytics-empty">No donation status data yet.</p>}
+                </section>
+
+                <section className="analytics-card">
+                  <h2>🥗 Food Type Breakdown</h2>
+                  <p className="analytics-subtitle">Donations by food category</p>
+                  {analytics.food_type_breakdown.length ? analytics.food_type_breakdown.map((item) => (
+                    <div className="simple-list-row" key={item.food_type}>
+                      <span>{item.food_type}</span>
+                      <strong>{item.donation_count} donations · {Number(item.surplus_meals).toLocaleString()} meals</strong>
+                    </div>
+                  )) : <p className="analytics-empty">No food category data yet.</p>}
+                </section>
+
+                <section className="analytics-card">
+                  <h2>🏆 Top NGOs</h2>
+                  <p className="analytics-subtitle">Ranked by donation count</p>
+                  {analytics.top_ngos.length ? analytics.top_ngos.map((item, index) => (
+                    <div className="simple-list-row" key={item.ngo_name}>
+                      <span>{index + 1}. {item.ngo_name}</span>
+                      <strong>{item.donation_count} donations · {Number(item.meals_rescued).toLocaleString()} rescued meals</strong>
+                    </div>
+                  )) : <p className="analytics-empty">No NGO data yet.</p>}
+                </section>
+              </div>
+            </>
+          ) : (
+            <div className="analytics-empty">Analytics are not available. Check that the backend API is running.</div>
+          )}
 
           {/* DONATION TABLE */}
 
