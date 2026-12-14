@@ -788,19 +788,6 @@ FastAPI Swagger UI provides interactive documentation for testing and exploring 
 
 ![FoodLink AI Swagger](screenshots/swagger.png)
 
-### Prediction Interface
-
-The React interface allows restaurant users to enter operational data and request a surplus prediction.
-
-### Donation Dashboard
-
-The dashboard provides a centralized view of donation records and allows the donation status to be updated.
-
-### Swagger API
-
-FastAPI Swagger UI provides an interactive interface for testing backend APIs.
-
-> Add project screenshots here after taking final screenshots.
 
 ---
 
