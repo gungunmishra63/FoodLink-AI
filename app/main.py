@@ -307,6 +307,16 @@ def match_ngo(data: RestaurantRequest):
     surplus = prediction["predicted_surplus"]
     surplus_level = prediction["surplus_level"]
 
+    # Do not search for an NGO or create a donation when there is no surplus.
+    if surplus <= 0:
+        return {
+            "donation_id": None,
+            "predicted_surplus": 0.0,
+            "surplus_level": str(surplus_level),
+            "best_ngo": None,
+            "message": "No surplus food available for donation"
+        }
+
     # STEP 2: Get NGOs from MySQL
     connection = get_db_connection()
     cursor = connection.cursor(dictionary=True)
