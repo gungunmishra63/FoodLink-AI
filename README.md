@@ -1,8 +1,30 @@
 # 🍱 FoodLink AI
 
+<div align="center">
+
 ### Predict. Connect. Rescue.
 
-> An AI-powered food surplus prediction and NGO matching platform that helps restaurants connect excess food with suitable NGOs for timely food rescue.
+**An ML-powered food rescue prototype connecting restaurant surplus predictions with suitable NGO matches.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![Project](https://img.shields.io/badge/Stage-Educational%20Prototype-blue?style=flat-square)
+
+[**View repository**](https://github.com/gungunmishra63/FoodLink-AI) · [**Explore API code**](https://github.com/gungunmishra63/FoodLink-AI/tree/main/app) · [**Report an issue**](https://github.com/gungunmishra63/FoodLink-AI/issues)
+
+</div>
+
+---
+
+## 🧭 Explore this project
+
+| [Overview](#-overview) | [Features](#-key-features) | [ML approach](#-machine-learning) |
+|---|---|---|
+| [API reference](#-rest-api) | [Database design](#️-database-design) | [Frontend](#️-frontend) |
+| [Setup guide](#️-how-to-run) | [Screenshots](#-application-screens) | [Roadmap](#-future-enhancements) |
 
 ---
 
