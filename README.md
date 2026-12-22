@@ -1,6 +1,8 @@
-# 🍱 FoodLink AI
-
 <div align="center">
+
+![FoodLink AI — Predict. Connect. Rescue.](docs/images/foodlink-hero.svg)
+
+# 🍱 FoodLink AI
 
 ### Predict. Connect. Rescue.
 
@@ -13,7 +15,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Project](https://img.shields.io/badge/Stage-Educational%20Prototype-blue?style=flat-square)
 
-[**View repository**](https://github.com/gungunmishra63/FoodLink-AI) · [**Explore API code**](https://github.com/gungunmishra63/FoodLink-AI/tree/main/app) · [**Report an issue**](https://github.com/gungunmishra63/FoodLink-AI/issues)
+[**View repository**](https://github.com/gungunmishra63/FoodLink-AI) · [**Explore API code**](https://github.com/gungunmishra63/FoodLink-AI/tree/main/app) · [**View workflow**](docs/images/foodlink-workflow.svg) · [**Report an issue**](https://github.com/gungunmishra63/FoodLink-AI/issues)
 
 </div>
 
@@ -786,29 +788,20 @@ A donation record is then created in MySQL.
 
 ---
 
-## 📸 Application Screens
+## 📸 Product workflow
 
-### 🤖 AI Food Surplus Prediction & NGO Matching
+The following visual summarizes the implemented prototype flow from restaurant inputs to donation tracking.
 
-Restaurants can enter operational data to predict food surplus and find the most suitable NGO based on distance, capacity, and urgency.
+![FoodLink AI workflow](docs/images/foodlink-workflow.svg)
 
-![FoodLink AI Prediction](screenshots/prediction.png)
+| Experience | What the user does |
+|---|---|
+| **Surplus prediction** | Enters restaurant and operational details to estimate surplus meals. |
+| **NGO matching** | Reviews the suggested NGO based on distance, capacity, and urgency. |
+| **Donation tracking** | Follows a donation through pending, accepted, picked-up, and completed states. |
+| **API exploration** | Uses FastAPI Swagger UI at `/docs` to test available endpoints. |
 
----
-
-### 📊 Donation Management Dashboard
-
-The dashboard provides an overview of donations with real-time status tracking including Pending, Accepted, Picked Up, and Completed states.
-
-![FoodLink AI Dashboard](screenshots/dashboard.png)
-
----
-
-### 📚 Interactive REST API Documentation
-
-FastAPI Swagger UI provides interactive documentation for testing and exploring the FoodLink AI backend APIs.
-
-![FoodLink AI Swagger](screenshots/swagger.png)
+> **UI screenshots:** The repository currently does not contain verified application screenshots. Add genuine captures from the running frontend and Swagger UI under `docs/images/` when available; avoid using mock screenshots as product evidence.
 
 
 ---
